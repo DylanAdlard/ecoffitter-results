@@ -1,216 +1,216 @@
-Species$Agent$0.000125$0.00024$0.0005$0.001$0.002$0.004$0.008$0.016$0.03$0.06$0.125$0.25$0.5$1$2$4$8$16$32$64$128$256$512$ECOFF$Status$Comments$Date$User$ECOFF of individual distribution$Percentage used for individual ECOFF$Wild-type mode of individual distribution$Exact mean ECOFF for aggregated distributions$SD of the exact mean of aggregated distributions$Consensus ECOFF for the species/agent* on aggregated distributions (ID = insufficient data)$Confidence interval$Distribution ID
-Acinetobacter baumannii$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$4$10$9$2$4$0$0$0$0$0$0$0$ID$approved$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$2.8843458337413$99.9$0.5$0$0$-1$$39329
-Acinetobacter baumannii$Eravacycline$0$0$0$0$0$0$0$11$124$341$274$211$652$574$148$14$2$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:43:38$gukah$$$$$$$$66089
-Acinetobacter lwoffii$Eravacycline$0$0$0$0$0$0$0$0$3$7$14$5$0$0$0$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Eurofins 500951$2020-05-30 23:47:29$gukah$0.51211682515856$99.9$0.125$0$0$-1$$39330
-Bacteroides (Phocaeicola) vulgatus$Eravacycline$0$0$0$0$0$0$0$0$0$4$9$5$2$1$0$0$0$0$0$0$0$0$0$ID$approved$Agar dilution, Citron$2020-05-30 23:47:29$gukah$0.6335813375067$99.9$0.125$0$0$-1$$39350
-Bacteroides (Phocaeicola) vulgatus$Eravacycline$0$0$0$0$0$0$0$0$0$2$9$5$2$0$0$0$0$0$0$0$0$0$0$ID$approved$Agar dilution, Syndman$2020-05-30 23:47:29$gukah$0.38836134379499$99.9$0.125$0$0$-1$$39351
-Bacteroides fragilis$Eravacycline$0$0$0$0$0$0$0$0$0$8$38$56$47$15$21$8$5$0$0$0$0$0$0$1$approved$Agar dilution, IHMA 2340$2020-05-30 23:47:29$gukah$2.0068560348032$99.9$0.25$0.23411305484254$0.99018337784763$1$0.125 - 8$39341
-Bacteroides fragilis$Eravacycline$0$0$0$0$0$0$0$0$0$1$6$6$1$3$7$1$0$0$0$0$0$0$0$1$approved$Agar dilution, Citron$2020-05-30 23:47:29$gukah$0.54238016464474$99.9$2$0.23411305484254$0.99018337784763$1$0.125 - 8$39342
-Bacteroides fragilis$Eravacycline$0$0$0$0$0$0$0$0$1$1$12$42$36$11$5$2$0$0$0$0$0$0$0$1$approved$Agar dilution, Syndman$2020-05-30 23:47:29$gukah$1.4948758929061$99.9$0.25$0.23411305484254$0.99018337784763$1$0.125 - 8$39343
-Bacteroides ovatus$Eravacycline$0$0$0$0$0$0$0$0$0$3$7$7$9$4$0$0$0$0$0$0$0$0$0$ID$approved$Agar dilution, Snydman$2020-05-30 23:47:29$gukah$5.0552969574534$99.9$0.5$0$0$-1$$39344
-Bacteroides thetaiotaomicron$Eravacycline$0$0$0$0$0$0$0$0$1$7$10$10$12$13$6$2$1$0$0$0$0$0$0$-$rejected$Agar dilution, IHMA 2340$2020-05-30 23:47:29$gukah$$$$$$$$39345
-Bacteroides thetaiotaomicron$Eravacycline$0$0$0$0$0$0$0$0$0$0$1$4$15$0$0$4$0$0$0$0$0$0$0$ID$approved$Agar dilution, Citron$2020-05-30 23:47:29$gukah$0.46272982493377$99.9$0.5$0$0$-1$$39346
-Bacteroides thetaiotaomicron$Eravacycline$0$0$0$0$0$0$0$0$0$3$7$27$21$9$2$1$0$0$0$0$0$0$0$ID$approved$Agar dilution, Syndman$2020-05-30 23:47:29$gukah$1.9606354828945$99.9$0.25$0$0$-1$$39347
-Bacteroides uniformis$Eravacycline$0$0$0$0$0$0$0$0$7$1$1$2$1$3$1$0$0$0$0$0$0$0$0$ID$approved$Agar dilution, IHMA 2340$2020-05-30 23:47:29$gukah$0.041595968531988$99.9$0.031$0$0$-1$$39348
-Bacteroides uniformis$Eravacycline$0$0$0$0$0$0$0$0$0$1$5$3$2$4$0$0$0$0$0$0$0$0$0$ID$approved$Agar dilution, Syndman$2020-05-30 23:47:29$gukah$0.79765179841402$99.9$0.125$0$0$-1$$39349
-Citrobacter braakii$Eravacycline$0$0$0$0$0$0$0$22$0$1$14$4$1$2$0$0$0$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$$$$$$$$39261
-Citrobacter freundii$Eravacycline$0$0$0$0$0$0$0$2$0$1$21$21$7$0$0$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Eurofin 100851$2020-05-30 23:47:29$gukah$0.68842583145584$99.9$0.125$0$0$-1$$39262
-Citrobacter freundii$Eravacycline$0$0$0$0$0$0$0$0$0$0$2$7$26$9$6$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$1.3554818258198$99.9$0.5$0$0$-1$$39263
-Citrobacter freundii$Eravacycline$0$0$0$0$0$0$0$57$0$1$64$181$23$14$2$1$0$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$$$$$$$$39264
-Citrobacter freundii$Eravacycline$0$0$0$0$0$0$0$69$0$0$7$113$73$15$11$2$0$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$$$$$$$$39265
-Citrobacter freundii$Eravacycline$0$0$0$0$0$0$0$74$0$4$92$69$32$15$6$1$0$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$$$$$$$$39266
-Citrobacter freundii$Eravacycline$0$0$0$0$0$0$0$0$0$1$26$282$120$24$6$3$0$0$0$0$0$0$0$-$approved$IHMA 2018$2025-04-23 04:33:08$jotur$$$$$$$$62475
-Citrobacter freundii$Eravacycline$0$0$0$0$0$0$0$0$0$1$23$294$86$30$10$2$0$0$0$0$0$0$0$-$approved$IHMA 2019$2025-04-23 04:33:08$jotur$$$$$$$$62476
-Citrobacter freundii$Eravacycline$0$0$0$0$0$0$0$0$0$3$49$224$44$17$8$2$0$0$0$0$0$0$0$-$approved$IHMA 2020$2025-04-23 04:33:08$jotur$$$$$$$$62477
-Citrobacter freundii$Eravacycline$0$0$0$0$0$0$0$0$0$1$116$274$51$18$7$1$0$0$0$0$0$0$0$-$approved$IHMA 2021$2025-04-23 04:33:08$jotur$$$$$$$$62478
-Citrobacter freundii$Eravacycline$0$0$0$0$0$0$0$0$0$2$81$270$44$11$6$0$0$0$0$0$0$0$0$-$approved$IHMA 2022$2025-04-23 04:33:08$jotur$$$$$$$$62479
-Citrobacter freundii$Eravacycline$0$0$0$0$0$0$0$0$0$8$295$1344$345$101$37$8$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66090
-Citrobacter koseri$Eravacycline$0$0$0$0$0$0$0$7$0$0$94$106$17$1$0$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$0.53187453553133$99.9$0.25$0$0$-1$$39267
-Citrobacter koseri$Eravacycline$0$0$0$0$0$0$0$9$0$1$67$82$17$3$0$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$0.61823282019369$99.9$0.25$0$0$-1$$39268
-Citrobacter koseri$Eravacycline$0$0$0$0$0$0$0$260$0$3$96$20$7$0$0$0$0$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$$$$$$$$39269
-Citrobacter koseri$Eravacycline$0$0$0$0$0$0$0$0$0$16$871$699$99$9$1$0$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66091
-Clostridioides difficile$Eravacycline$0$0$0$0$0$1$1$0$70$12$0$1$5$0$0$0$0$0$0$0$0$0$0$ID$rejected$Agar dilution, IHMA 2340$2020-05-30 23:47:29$gukah$0.049499871246549$99.9$0.031$0$0$-1$$39352
-Clostridioides difficile$Eravacycline$0$0$0$0$0$0$1$0$22$43$9$1$0$0$0$0$0$0$0$0$0$0$0$ID$approved$Agar dilution, Syndman$2020-05-30 23:47:29$gukah$0.14192217753147$99.9$0.063$0$0$-1$$39353
-Clostridium innocuum$Eravacycline$0$0$0$0$0$0$2$0$13$4$1$0$0$0$0$0$0$0$0$0$0$0$0$ID$rejected$Agar dilution, IHMA 2340$2020-05-30 23:47:29$gukah$0.071334242898535$99.9$0.031$0$0$-1$$39354
-Clostridium perfringens$Eravacycline$0$0$0$0$0$0$0$0$22$14$10$13$11$3$1$0$0$0$0$0$0$0$0$-$rejected$Agar dilution, IHMA 2340$2020-05-30 23:47:29$gukah$$$$$$$$39355
-Clostridium perfringens$Eravacycline$0$0$0$0$0$0$0$0$1$2$5$1$4$2$0$0$0$0$0$0$0$0$0$-$rejected$Agar dilution, Syndman$2020-05-30 23:47:29$gukah$$$$$$$$39356
-Enterobacter asburiae$Eravacycline$0$0$0$0$0$0$0$14$0$0$7$26$17$1$1$0$0$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$$$$$$$$39274
-Enterobacter asburiae$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$0$1$0$0$0$0$0$0$0$0$0$0$-$rejected$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66092
-Enterobacter cloacae$Eravacycline$0$0$0$0$0$0$0$6$0$0$0$2$14$5$7$1$0$0$0$0$0$0$0$2$approved$Microdilution, Eurofins 500951$2020-05-30 23:47:29$gukah$1.1358386473673$99.9$0.5$0.16218711203578$0.64774936792505$2$0.5 - 2$39275
-Enterobacter cloacae$Eravacycline$0$0$0$0$0$0$0$2$1$3$0$16$21$6$5$0$0$0$0$0$0$0$0$2$approved$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$2.2941958248487$99.9$0.5$0.16218711203578$0.64774936792505$2$0.5 - 2$39276
-Enterobacter cloacae$Eravacycline$0$0$0$0$0$0$0$0$0$1$1$16$44$18$1$3$2$0$0$0$0$0$0$2$approved$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$1.5261979799378$99.9$0.5$0.16218711203578$0.64774936792505$2$0.5 - 2$39277
-Enterobacter cloacae$Eravacycline$0$0$0$0$0$0$0$0$0$0$3$96$330$38$11$13$4$0$0$0$0$0$0$2$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$0.8550317688415$99.9$0.5$0.16218711203578$0.64774936792505$2$0.5 - 2$39278
-Enterobacter cloacae$Eravacycline$0$0$0$0$0$0$0$0$0$0$8$159$233$20$15$5$0$0$0$0$0$0$0$2$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$0.84741300695558$99.9$0.5$0.16218711203578$0.64774936792505$2$0.5 - 2$39279
-Enterobacter cloacae$Eravacycline$0$0$0$0$0$0$0$0$0$1$25$208$118$22$9$7$1$0$0$0$0$0$0$2$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.6812456398263$99.9$0.25$0.16218711203578$0.64774936792505$2$0.5 - 2$39280
-Enterobacter cloacae$Eravacycline$0$0$0$0$0$0$0$0$0$1$3$280$172$22$13$14$3$0$0$0$0$0$0$-$approved$IHMA 2018$2025-04-23 04:33:08$jotur$$$$$$$$62480
-Enterobacter cloacae$Eravacycline$0$0$0$0$0$0$0$0$0$1$1$219$237$26$15$12$2$0$0$0$0$0$0$-$approved$IHMA 2019$2025-04-23 04:33:08$jotur$$$$$$$$62481
-Enterobacter cloacae$Eravacycline$0$0$0$0$0$0$0$0$1$1$12$278$112$25$8$17$2$0$0$0$0$0$0$-$approved$IHMA 2020$2025-04-23 04:33:08$jotur$$$$$$$$62482
-Enterobacter cloacae$Eravacycline$0$0$0$0$0$0$0$0$1$0$15$278$64$19$13$12$0$3$0$0$0$0$0$-$approved$IHMA 2021$2025-04-23 04:33:08$jotur$$$$$$$$62483
-Enterobacter cloacae$Eravacycline$0$0$0$0$0$0$0$0$0$0$11$283$78$13$7$3$1$0$0$0$0$0$0$-$approved$IHMA 2022$2025-04-23 04:33:08$jotur$$$$$$$$62484
-Enterobacter cloacae$Eravacycline$0$0$0$0$0$0$0$0$2$3$42$1339$661$105$56$58$8$3$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66093
-Enterococcus faecalis$Eravacycline$0$0$0$0$0$0$0$3$7$53$36$0$0$0$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$0.21349187314819$99.9$0.063$-2.9098481721727$0.7172925143158$0.25$0.06 - 0.25$39251
-Enterococcus faecalis$Eravacycline$0$0$0$0$0$0$3$0$32$52$24$0$0$0$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$0.24057760479556$99.9$0.063$-2.9098481721727$0.7172925143158$0.25$0.06 - 0.25$39252
-Enterococcus faecalis$Eravacycline$0$0$0$0$0$0$1$2$112$352$23$3$3$0$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$0.094208962886777$99.9$0.063$-2.9098481721727$0.7172925143158$0.25$0.06 - 0.25$39253
-Enterococcus faecalis$Eravacycline$0$0$0$0$0$0$1$2$169$228$5$0$1$0$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$0.081148363162248$99.9$0.063$-2.9098481721727$0.7172925143158$0.25$0.06 - 0.25$39254
-Enterococcus faecalis$Eravacycline$0$0$0$0$0$0$0$1$53$178$20$0$0$0$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.10622666706378$99.9$0.063$-2.9098481721727$0.7172925143158$0.25$0.06 - 0.25$39255
-Enterococcus faecalis$Eravacycline$0$0$0$0$0$0$1$12$16$14$2$3$4$0$0$0$0$0$0$0$0$0$0$-$approved$EDL BMD, Eravacycline project 2019.$2024-03-05 08:16:57$jenny$$$$$$$$54949
-Enterococcus faecalis$Eravacycline$0$0$0$1$0$3$16$187$986$1092$147$5$5$0$0$0$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66094
-Enterococcus faecium$Eravacycline$0$0$0$0$0$0$0$19$33$51$9$0$1$0$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$0.23192803463682$99.9$0.063$-2.9640423987757$0.98466137864055$0.25$0.03 - 0.5$39256
-Enterococcus faecium$Eravacycline$0$0$0$0$0$0$2$2$16$18$6$0$0$0$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$0.21159570851522$99.9$0.063$-2.9640423987757$0.98466137864055$0.25$0.03 - 0.5$39257
-Enterococcus faecium$Eravacycline$0$0$0$0$0$0$2$0$174$247$15$8$7$1$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$0.10131355155751$99.9$0.063$-2.9640423987757$0.98466137864055$0.25$0.03 - 0.5$39258
-Enterococcus faecium$Eravacycline$0$0$0$0$0$0$0$0$165$53$4$2$1$1$0$0$0$0$0$0$0$0$0$0.125$rejected$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$0.125$$$$$0.125$$39259
-Enterococcus faecium$Eravacycline$0$0$0$0$0$0$2$1$112$30$3$1$1$0$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.054251240763744$99.9$0.031$-2.9640423987757$0.98466137864055$0.25$0.03 - 0.5$39260
-Enterococcus faecium$Eravacycline$0$0$0$0$0$0$0$16$12$7$2$2$7$4$0$0$0$0$0$0$0$0$0$-$rejected$EDL BMD, Eravacycline project 2019.$2024-03-05 08:16:57$jenny$$$$$$$$54951
-Enterococcus faecium$Eravacycline$0$0$0$0$0$1$14$457$1196$429$74$25$12$4$2$0$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66095
-Escherichia coli$Eravacycline$0$0$0$0$0$0$0$0$0$0$16$30$6$2$0$1$0$0$0$0$0$0$0$0.5$approved$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$0.54423876535964$99.9$0.25$-1.3317423643983$0.41877735060305$0.5$0.25 - 1$39281
-Escherichia coli$Eravacycline$0$0$0$0$0$0$0$7$0$5$17$13$2$0$0$0$0$0$0$0$0$0$0$0.5$approved$Microdilution, Eurofins 500951 Creighton$2020-05-30 23:47:29$gukah$0.54514610670825$99.9$0.125$-1.3317423643983$0.41877735060305$0.5$0.25 - 1$39282
-Escherichia coli$Eravacycline$0$0$0$0$0$0$0$14$0$25$307$135$28$3$4$0$0$0$0$0$0$0$0$0.5$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$0.32251396244626$99.9$0.125$-1.3317423643983$0.41877735060305$0.5$0.25 - 1$39283
-Escherichia coli$Eravacycline$0$0$0$0$0$0$0$0$0$15$243$185$40$11$0$0$0$0$0$0$0$0$0$0.5$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$0.33828290044623$99.9$0.125$-1.3317423643983$0.41877735060305$0.5$0.25 - 1$39284
-Escherichia coli$Eravacycline$0$0$0$0$0$0$0$0$2$94$301$93$11$1$1$0$0$0$0$0$0$0$0$0.5$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.3057715360069$99.9$0.125$-1.3317423643983$0.41877735060305$0.5$0.25 - 1$39285
-Escherichia coli$Eravacycline$0$0$0$0$0$0$0$0$0$23$54$13$9$3$0$0$0$0$0$0$0$0$0$-$approved$EDL BMD, Eravacycline project 2019.$2024-03-05 08:16:57$jenny$$$$$$$$54945
-Escherichia coli$Eravacycline$0$0$0$0$0$0$0$1$0$21$249$220$18$5$1$0$0$0$0$0$0$0$0$-$approved$IHMA 2018$2025-04-23 04:33:08$jotur$$$$$$$$62485
-Escherichia coli$Eravacycline$0$0$0$0$0$0$0$0$0$38$238$204$28$4$2$0$0$0$0$0$0$0$0$-$approved$IHMA 2019$2025-04-23 04:33:09$jotur$$$$$$$$62486
-Escherichia coli$Eravacycline$0$0$0$0$0$0$0$1$1$59$308$152$9$0$1$1$1$0$0$0$0$0$0$-$approved$IHMA 2020$2025-04-23 04:33:09$jotur$$$$$$$$62487
-Escherichia coli$Eravacycline$0$0$0$0$0$0$0$0$2$116$290$116$4$0$0$0$0$0$0$0$0$0$0$-$approved$IHMA 2021$2025-04-23 04:33:09$jotur$$$$$$$$62488
-Escherichia coli$Eravacycline$0$0$0$0$0$0$0$1$2$93$349$130$5$0$1$0$0$0$0$0$0$0$0$-$approved$IHMA 2022$2025-04-23 04:33:09$jotur$$$$$$$$62489
-Escherichia coli$Eravacycline$0$0$0$0$0$0$0$1$1$34$241$266$25$3$2$1$0$1$0$0$0$0$0$-$approved$ESBL-positive, ervacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66096
-Escherichia coli$Eravacycline$0$0$0$0$0$0$0$2$4$293$1193$557$39$6$3$0$0$0$0$0$0$0$0$-$approved$ESBL-negative, eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66097
-Haemophilus influenzae$Eravacycline$0$0$0$0$0$0$1$0$0$5$39$4$1$0$0$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Eurofin 100851$2020-05-30 23:47:29$gukah$0.2032265901994$99.9$0.125$0$0$-1$$39286
-Haemophilus influenzae$Eravacycline$0$0$0$0$0$0$0$5$15$27$225$211$14$0$0$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$0.50138211547482$99.9$0.125$0$0$-1$$39287
-Haemophilus influenzae$Eravacycline$0$0$0$0$0$0$0$4$8$126$227$16$1$0$0$0$0$0$0$0$0$0$0$-$approved$BL-negat ive, eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66098
-Haemophilus influenzae$Eravacycline$0$0$0$0$0$0$0$0$0$35$108$16$1$0$0$0$1$0$0$0$0$0$0$-$approved$BL-positive, eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66099
-Hafnia alvei$Eravacycline$0$0$0$0$0$0$0$11$0$0$0$7$7$4$0$0$0$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$$$$$$$$39288
-Klebsiella aerogenes$Eravacycline$0$0$0$0$0$0$0$42$0$0$0$27$1$1$1$0$0$0$0$0$0$0$0$-$rejected$Microdilution, Eurofins 500951$2020-05-30 23:47:29$gukah$$$$$$$$39270
-Klebsiella aerogenes$Eravacycline$0$0$0$0$0$0$0$136$0$0$8$230$216$24$12$7$2$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$$$$$$$$39271
-Klebsiella aerogenes$Eravacycline$0$0$0$0$0$0$0$0$0$0$8$186$31$8$4$7$0$0$0$0$0$0$0$ID$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$0.4035559864165$99.9$0.25$0$0$-1$$39272
-Klebsiella aerogenes$Eravacycline$0$0$0$0$0$0$0$1$0$0$69$103$27$4$2$5$0$0$0$0$0$0$0$ID$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.66735008986312$99.9$0.25$0$0$-1$$39273
-Klebsiella aerogenes$Eravacycline$0$0$0$0$0$0$0$0$2$4$237$1812$161$70$56$29$1$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66100
-Klebsiella oxytoca$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$16$8$4$2$0$0$0$0$0$0$0$0$0.5$rejected$Microdilution, Eurofins 500951$2020-05-30 23:47:29$gukah$0.5$$$$$0.5$$39289
-Klebsiella oxytoca$Eravacycline$0$0$0$0$0$0$0$0$0$5$0$31$6$1$0$0$0$0$0$0$0$0$0$0.25$rejected$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$0.058670172433596$99.9$0.25$-2.1352838563257$1.3854941997477$0.25$0.03 - 2$39290
-Klebsiella oxytoca$Eravacycline$0$0$0$0$0$0$0$0$0$1$134$307$29$17$8$0$1$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$0.41596139299529$99.9$0.25$-2.1352838563257$1.3854941997477$0.25$0.03 - 2$39291
-Klebsiella oxytoca$Eravacycline$0$0$0$0$0$0$0$0$0$0$129$234$34$17$4$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$0.48276096346972$99.9$0.25$-2.1352838563257$1.3854941997477$0.25$0.03 - 2$39292
-Klebsiella oxytoca$Eravacycline$0$0$0$0$0$0$0$0$0$16$202$46$13$6$2$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.22785549472784$99.9$0.125$-2.1352838563257$1.3854941997477$0.25$0.03 - 2$39293
-Klebsiella oxytoca$Eravacycline$0$0$0$0$0$0$0$0$0$2$134$323$24$22$2$1$0$0$0$0$0$0$0$-$approved$IHMA 2018$2025-04-23 04:33:09$jotur$$$$$$$$62490
-Klebsiella oxytoca$Eravacycline$0$0$0$0$0$0$0$0$0$4$95$369$16$13$5$1$0$0$0$0$0$0$0$-$approved$IHMA 2019$2025-04-23 04:33:09$jotur$$$$$$$$62491
-Klebsiella oxytoca$Eravacycline$0$0$0$0$0$0$0$0$1$2$279$197$17$10$3$0$0$0$0$0$0$0$0$-$approved$IHMA 2020$2025-04-23 04:33:09$jotur$$$$$$$$62492
-Klebsiella oxytoca$Eravacycline$0$0$0$0$0$0$0$0$0$11$344$92$7$12$3$0$0$0$0$0$0$0$0$-$approved$IHMA 2021$2025-04-23 04:33:09$jotur$$$$$$$$62493
-Klebsiella oxytoca$Eravacycline$0$0$0$0$0$0$0$0$0$1$337$162$19$8$2$0$0$0$0$0$0$0$0$-$approved$IHMA 2022$2025-04-23 04:33:09$jotur$$$$$$$$62494
-Klebsiella oxytoca$Eravacycline$0$0$0$0$0$0$0$0$0$1$43$81$15$18$5$2$0$0$0$0$0$0$0$-$approved$ESBL-positive, eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66101
-Klebsiella oxytoca$Eravacycline$0$0$0$0$0$0$0$0$1$19$1146$1062$68$47$10$0$0$0$0$0$0$0$0$-$approved$ESBL-negative, eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66102
-Klebsiella pneumoniae$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$17$21$9$5$2$1$0$0$0$0$0$0$2$approved$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$2.7860954319304$99.9$0.5$0.28437907537611$1.0313242490165$2$0.5 - 4$39294
-Klebsiella pneumoniae$Eravacycline$0$0$0$0$0$0$0$0$0$0$1$9$7$6$1$0$0$0$0$0$0$0$0$2$approved$Microdilution, Eurofins 500951 Creighton$2020-05-30 23:47:29$gukah$2.8140798707198$99.9$0.25$0.28437907537611$1.0313242490165$2$0.5 - 4$39295
-Klebsiella pneumoniae$Eravacycline$0$0$0$0$0$0$0$0$0$4$2$58$99$12$5$4$0$0$0$0$0$0$0$2$approved$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$0.96578056509654$99.9$0.5$0.28437907537611$1.0313242490165$2$0.5 - 4$39296
-Klebsiella pneumoniae$Eravacycline$0$0$0$0$0$0$0$0$0$0$16$196$179$62$34$7$3$0$0$0$0$0$0$2$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$1.252899923373$99.9$0.25$0.28437907537611$1.0313242490165$2$0.5 - 4$39297
-Klebsiella pneumoniae$Eravacycline$0$0$0$0$0$0$0$0$0$0$15$303$115$26$21$5$1$0$0$0$0$0$0$2$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$0.50365144555167$99.9$0.25$0.28437907537611$1.0313242490165$2$0.5 - 4$39298
-Klebsiella pneumoniae$Eravacycline$0$0$0$0$0$0$0$0$0$1$114$247$84$33$22$9$2$0$0$0$0$0$0$2$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.68293984875354$99.9$0.25$0.28437907537611$1.0313242490165$2$0.5 - 4$39299
-Klebsiella pneumoniae$Eravacycline$0$0$0$0$0$0$0$0$0$0$18$332$98$45$30$9$0$1$0$0$0$0$0$-$approved$IHMA 2018$2025-04-23 04:33:09$jotur$$$$$$$$62495
-Klebsiella pneumoniae$Eravacycline$0$0$0$0$0$0$0$0$0$1$16$332$105$36$15$4$1$0$0$0$0$0$0$-$approved$IHMA 2019$2025-04-23 04:33:09$jotur$$$$$$$$62496
-Klebsiella pneumoniae$Eravacycline$0$0$0$0$0$0$0$0$0$1$19$350$82$29$18$14$0$0$0$0$0$0$0$-$approved$IHMA 2020$2025-04-23 04:33:09$jotur$$$$$$$$62497
-Klebsiella pneumoniae$Eravacycline$0$0$0$0$0$0$0$0$0$4$55$358$46$24$25$8$0$0$0$0$0$0$0$-$approved$IHMA 2021$2025-04-23 04:33:09$jotur$$$$$$$$62498
-Klebsiella pneumoniae$Eravacycline$0$0$0$0$0$0$0$0$1$2$60$545$91$39$17$6$0$0$0$0$0$0$0$-$approved$IHMA 2022$2025-04-23 04:33:09$jotur$$$$$$$$62499
-Klebsiella pneumoniae$Eravacycline$0$0$0$0$0$0$0$0$0$0$23$309$241$104$30$16$1$0$1$0$0$0$0$-$approved$ESBL-positive, eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66103
-Klebsiella pneumoniae$Eravacycline$0$0$0$0$0$0$0$0$1$8$145$1607$182$68$75$25$1$0$1$0$0$0$0$-$approved$ESBL-negative, eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66104
-Klebsiella variicola$Eravacycline$0$0$0$0$0$0$0$0$0$1$7$33$4$3$1$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.42659698425221$99.9$0.25$0$0$-1$$39300
-Morganella morganii$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$0$6$17$7$0$0$0$0$0$0$0$0$4$approved$Microdiultion, Eurofins 500951$2020-05-30 23:47:29$gukah$2.920325006564$99.9$1$1.4307038696975$0.97302367352655$4$0.5 - 16$39301
-Morganella morganii$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$8$30$93$72$11$2$0$0$0$0$0$0$4$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$5.0660691584265$99.9$1$1.4307038696975$0.97302367352655$4$0.5 - 16$39302
-Morganella morganii$Eravacycline$0$0$0$0$0$0$0$0$0$0$1$1$42$34$10$4$0$0$0$0$0$0$0$4$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$1.324195286262$99.9$0.5$1.4307038696975$0.97302367352655$4$0.5 - 16$39303
-Morganella morganii$Eravacycline$0$0$0$0$0$0$0$0$0$0$2$27$159$81$29$6$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66105
-Peptostreptococcus anaerobius$Eravacycline$0$0$0$0$0$0$0$0$33$5$1$0$1$0$0$0$0$0$0$0$0$0$0$-$rejected$Agar dilution, IHMA 2340$2020-05-30 23:47:29$gukah$$$$$$$$39357
-Prevotella bivia$Eravacycline$0$0$0$0$0$0$0$0$0$2$15$15$16$13$0$1$0$0$0$0$0$0$0$ID$approved$Agar dilution, IHMA 2340$2020-05-30 23:47:29$gukah$5.6060795962536$99.9$0.5$0$0$-1$$39358
-Proteus mirabilis$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$1$19$27$3$0$0$0$0$0$0$0$0$4$approved$Microdilution, Eurofins 100851$2020-05-30 23:47:29$gukah$1.806707355433$99.9$1$1.7066205807802$0.63122468875094$4$2 - 8$39304
-Proteus mirabilis$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$0$2$19$27$0$0$0$0$0$0$0$0$4$approved$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$2.9547431211453$99.9$2$1.7066205807802$0.63122468875094$4$2 - 8$39305
-Proteus mirabilis$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$0$1$25$13$2$0$0$0$0$0$0$0$4$approved$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$2.1751897038622$99.9$1$1.7066205807802$0.63122468875094$4$2 - 8$39306
-Proteus mirabilis$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$7$53$152$172$23$1$0$0$0$0$0$0$4$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$5.4350041364005$99.9$2$1.7066205807802$0.63122468875094$4$2 - 8$39307
-Proteus mirabilis$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$1$10$86$177$34$0$0$0$0$0$0$0$4$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$4.4505178253833$99.9$2$1.7066205807802$0.63122468875094$4$2 - 8$39308
-Proteus mirabilis$Eravacycline$0$0$0$0$0$0$0$0$0$0$1$6$23$127$90$19$1$0$0$0$0$0$0$4$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$4.3047586822637$99.9$1$1.7066205807802$0.63122468875094$4$2 - 8$39309
-Proteus mirabilis$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$5$10$47$106$29$1$0$0$0$0$0$0$-$approved$ESBL-positive, eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66106
-Proteus mirabilis$Eravacycline$0$0$0$0$0$0$0$0$1$1$4$29$148$856$1073$136$3$0$0$0$0$0$0$-$approved$ESBL-negative, eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66107
-Proteus vulgaris$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$1$10$15$3$0$0$0$0$0$0$0$0$2$approved$Microdiultion, Eurofins 500951$2020-05-30 23:47:29$gukah$2.2899553048256$99.9$1$0.70596410174752$0.36653595493989$2$1 - 4$39310
-Proteus vulgaris$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$8$14$3$0$0$0$0$0$0$0$0$0$2$approved$Microdilution, Eurofins 100851$2020-05-30 23:47:29$gukah$1.1322474903488$99.9$0.5$0.70596410174752$0.36653595493989$2$1 - 4$39311
-Proteus vulgaris$Eravacycline$0$0$0$0$0$0$0$0$0$0$1$13$66$123$6$0$0$0$0$0$0$0$0$2$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$1.7791197493387$99.9$1$0.70596410174752$0.36653595493989$2$1 - 4$39312
-Proteus vulgaris$Eravacycline$0$0$0$0$0$0$0$0$0$0$2$4$35$64$2$1$0$0$0$0$0$0$0$2$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$1.6058800890371$99.9$1$0.70596410174752$0.36653595493989$2$1 - 4$39313
-Proteus vulgaris$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$4$31$23$1$0$0$0$0$0$0$0$0$2$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$1.5591761600383$99.9$0.5$0.70596410174752$0.36653595493989$2$1 - 4$39314
-Proteus vulgaris$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$28$201$332$16$1$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66108
-Providencia rettgeri$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$1$3$14$30$3$0$0$0$0$0$0$0$ID$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$4.0874619146303$99.9$2$0$0$-1$$39315
-Providencia rettgeri$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$3$2$14$12$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$9.1177534179387$99.9$1$0$0$-1$$39316
-Providencia rettgeri$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$8$43$210$196$16$3$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66109
-Providencia stuartii$Eravacycline$0$0$0$0$0$0$0$0$0$0$1$3$22$16$6$2$0$0$0$0$0$0$0$4$approved$Microdilution, Eurofins 100851$2020-05-30 23:47:29$gukah$2.4925743599577$99.9$0.5$1.651465215171$0.66075482421673$4$1 - 8$39317
-Providencia stuartii$Eravacycline$0$0$0$0$0$0$0$0$0$0$1$1$3$30$13$1$1$0$0$0$0$0$0$4$approved$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$2.5956297254747$99.9$1$1.651465215171$0.66075482421673$4$1 - 8$39318
-Providencia stuartii$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$0$13$32$23$9$3$0$0$0$0$0$0$4$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$6.2355681453167$99.9$1$1.651465215171$0.66075482421673$4$1 - 8$39319
-Providencia stuartii$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$2$5$28$9$2$4$0$0$0$0$0$0$4$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$2.4143230131381$99.9$1$1.651465215171$0.66075482421673$4$1 - 8$39320
-Providencia stuartii$Eravacycline$0$0$0$0$0$0$0$0$0$0$3$11$63$213$150$32$4$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66110
-Pseudomonas aeruginosa$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$0$0$1$1$4$27$15$0$0$1$0$0$32$approved$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$25.333856205431$99.9$8$4.4766387297297$0.4169802187131$32$8 - 64$39331
-Pseudomonas aeruginosa$Eravacycline$0$0$0$0$0$0$0$0$0$1$0$2$3$13$15$2$1$0$0$0$0$0$0$32$rejected$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$32$$$$$32$$39332
-Pseudomonas aeruginosa$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$0$2$3$8$56$253$141$36$0$0$0$0$32$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$30.628252079713$99.9$8$4.4766387297297$0.4169802187131$32$8 - 64$39333
-Pseudomonas aeruginosa$Eravacycline$0$0$0$0$0$0$0$0$0$0$1$1$5$9$19$222$197$59$9$0$0$0$0$32$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$20.185766516949$99.9$4$4.4766387297297$0.4169802187131$32$8 - 64$39334
-Pseudomonas aeruginosa$Eravacycline$0$0$0$0$0$0$0$2$1$0$1$1$3$13$19$180$199$0$0$0$0$0$0$32$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$15.687053945671$99.9$8$4.4766387297297$0.4169802187131$32$8 - 64$39335
-Salmonella enterica$Eravacycline$0$0$0$0$0$0$0$0$0$0$3$26$1$0$0$0$0$0$0$0$0$0$0$ID$approved$Microdiultion, Eurofins 500951$2020-05-30 23:47:29$gukah$0.33061795361065$99.9$0.25$0$0$-1$$39321
-Serratia marcescens$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$0$11$17$2$0$0$0$0$0$0$0$0$2$approved$Microdiultion, Eurofins 500951$2020-05-30 23:47:29$gukah$1.822246174237$99.9$1$0.93176253149147$0.60684195833931$2$1 - 4$39322
-Serratia marcescens$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$2$20$3$0$0$0$0$0$0$0$0$0$2$approved$Microdilution, Eurofins 100851$2020-05-30 23:47:29$gukah$0.83657365681428$99.9$0.5$0.93176253149147$0.60684195833931$2$1 - 4$39323
-Serratia marcescens$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$0$1$29$17$2$1$0$0$0$0$0$0$2$approved$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$2.2238113573939$99.9$1$0.93176253149147$0.60684195833931$2$1 - 4$39324
-Serratia marcescens$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$0$17$269$184$23$4$0$0$0$0$0$0$2$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$2.5910372895598$99.9$1$0.93176253149147$0.60684195833931$2$1 - 4$39325
-Serratia marcescens$Eravacycline$0$0$0$0$0$0$0$0$0$0$1$1$15$136$59$8$2$0$0$0$0$0$0$2$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$2.4086693664651$99.9$1$0.93176253149147$0.60684195833931$2$1 - 4$39326
-Serratia marcescens$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$4$54$99$21$4$1$0$0$0$0$0$0$2$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$2.2775650850365$99.9$1$0.93176253149147$0.60684195833931$2$1 - 4$39327
-Serratia marcescens$Eravacycline$0$0$0$0$0$0$0$0$0$1$1$0$87$177$35$5$1$1$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66113
-Shigella spp$Eravacycline$0$0$0$0$0$0$0$0$0$4$12$8$4$1$0$0$0$0$0$0$0$0$0$-$rejected$Microdiultion, Eurofins 500951$2020-05-30 23:47:29$gukah$$$$$$$$39328
-Staphylococcus aureus$Eravacycline$0$0$0$0$0$0$1$0$29$0$0$0$0$0$0$0$0$0$0$0$0$0$0$0.25$rejected$Microdilution, Eurofins 500951$2020-05-30 23:47:29$gukah$0.25$$$$$0.25$$39218
-Staphylococcus aureus$Eravacycline$0$0$0$0$0$0$0$0$0$56$69$36$2$0$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$0.52934442617795$99.9$0.125$-2.5325436064233$0.97291880434203$0.25$0.06 - 0.5$39219
-Staphylococcus aureus$Eravacycline$0$0$0$0$0$0$7$0$108$418$199$26$10$6$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$0.19397649894807$99.9$0.063$-2.5325436064233$0.97291880434203$0.25$0.06 - 0.5$39220
-Staphylococcus aureus$Eravacycline$0$0$0$0$0$0$0$5$115$657$156$24$14$9$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$0.12643188697539$99.9$0.063$-2.5325436064233$0.97291880434203$0.25$0.06 - 0.5$39221
-Staphylococcus aureus$Eravacycline$0$0$0$0$0$0$0$14$233$236$14$18$14$1$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$0.096409943290956$99.9$0.063$-2.5325436064233$0.97291880434203$0.25$0.06 - 0.5$39222
-Staphylococcus aureus$Eravacycline$0$0$0$0$0$0$0$0$67$344$74$8$13$5$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.123218562393$99.9$0.063$-2.5325436064233$0.97291880434203$0.25$0.06 - 0.5$39223
-Staphylococcus aureus$Eravacycline$0$0$0$0$0$0$0$0$20$40$11$13$8$7$1$0$0$0$0$0$0$0$0$-$approved$EDL BMD, Eravacycline project 2019.$2024-03-05 08:16:57$jenny$$$$$$$$54947
-Staphylococcus aureus MRSA$Eravacycline$0$0$0$0$0$0$3$26$647$464$96$83$27$5$2$0$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66114
-Staphylococcus aureus MSSA$Eravacycline$0$0$0$0$0$0$9$63$908$622$64$19$0$1$0$0$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66115
-Staphylococcus epidermidis$Eravacycline$0$0$0$0$0$0$0$0$0$53$5$16$27$5$0$0$0$0$0$0$0$0$0$-$rejected$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$$$$$$$$39224
-Staphylococcus epidermidis$Eravacycline$0$0$0$0$0$0$8$0$9$18$8$5$3$0$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$0.21165122139896$99.9$0.063$-2.1173499840144$0.74329320942563$0.25$0.06 - 1$39225
-Staphylococcus epidermidis$Eravacycline$0$0$0$0$0$0$0$2$13$85$29$46$84$18$0$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$0.14443176056594$99.9$0.063$-2.1173499840144$0.74329320942563$0.25$0.06 - 1$39226
-Staphylococcus epidermidis$Eravacycline$0$0$0$0$0$0$0$26$51$43$29$68$21$2$1$0$0$0$0$0$0$0$0$0.25$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.40045981857667$99.9$0.25$-2.1173499840144$0.74329320942563$0.25$0.06 - 1$39227
-Staphylococcus epidermidis$Eravacycline$0$0$0$0$0$0$9$139$336$151$327$324$108$19$5$0$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66116
-Staphylococcus haemolyticus$Eravacycline$0$0$0$0$0$0$0$6$13$42$26$48$20$7$0$0$0$0$0$0$0$0$0$-$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$$$$$$$$39228
-Staphylococcus haemolyticus$Eravacycline$0$0$0$0$0$0$0$1$42$6$28$51$12$3$1$0$0$0$0$0$0$0$0$-$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$$$$$$$$39229
-Staphylococcus haemolyticus$Eravacycline$0$0$0$0$0$0$0$5$60$22$22$56$9$4$2$0$0$0$0$0$0$0$0$-$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$$$$$$$$39230
-Staphylococcus haemolyticus$Eravacycline$0$0$0$0$0$0$1$32$185$52$105$124$12$5$10$1$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66117
-Staphylococcus hominis$Eravacycline$0$0$0$0$0$0$0$1$10$3$1$3$0$1$0$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$0.063417449586887$99.9$0.031$0$0$-1$$39231
-Staphylococcus hominis$Eravacycline$0$0$0$0$0$0$0$1$9$4$1$3$0$0$0$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.074463350776609$99.9$0.031$0$0$-1$$39232
-Staphylococcus saprophyticus$Eravacycline$0$0$0$0$0$0$0$0$0$14$3$2$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$$$$$$$$39233
-Staphylococcus saprophyticus$Eravacycline$0$0$0$0$0$0$0$0$2$12$6$2$0$0$0$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.17020934480629$99.9$0.063$0$0$-1$$39234
-Staphylococcus saprophyticus$Eravacycline$0$0$0$0$0$0$1$2$38$283$47$9$0$1$0$0$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66118
-Stenotrophomonas maltophilia$Eravacycline$0$0$0$0$0$0$0$0$0$0$1$15$8$3$1$1$0$0$0$0$0$0$0$4$approved$Microdiultion, Eurofins 500951$2020-05-30 23:47:29$gukah$0.58967451846867$99.9$0.25$1.2986829300259$1.2256449489918$4$0.5 - 8$39336
-Stenotrophomonas maltophilia$Eravacycline$0$0$0$0$0$0$0$0$0$0$0$3$7$25$7$3$3$1$0$0$0$0$0$4$approved$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$2.5906523021681$99.9$1$1.2986829300259$1.2256449489918$4$0.5 - 8$39337
-Stenotrophomonas maltophilia$Eravacycline$0$0$0$0$0$0$0$0$1$1$13$42$43$20$8$1$1$0$0$0$0$0$0$4$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$2.6915283661597$99.9$0.5$1.2986829300259$1.2256449489918$4$0.5 - 8$39338
-Stenotrophomonas maltophilia$Eravacycline$0$0$0$0$0$0$0$0$0$1$3$23$124$238$123$39$8$1$0$0$0$0$0$4$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$4.9900869409632$99.9$1$1.2986829300259$1.2256449489918$4$0.5 - 8$39339
-Stenotrophomonas maltophilia$Eravacycline$0$0$0$0$0$0$0$0$0$1$10$44$157$170$60$24$3$0$0$0$0$0$0$4$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$4.3912081136682$99.9$1$1.2986829300259$1.2256449489918$4$0.5 - 8$39340
-Stenotrophomonas maltophilia$Eravacycline$0$0$0$0$0$0$0$1$0$3$10$56$177$165$55$21$3$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66119
-Streptococcus agalactiae$Eravacycline$0$0$0$0$0$0$0$7$19$25$0$0$0$0$0$0$0$0$0$0$0$0$0$0.125$approved$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$0.1462126023114$99.9$0.063$-3.1607829324356$0.33645944901751$0.125$0.06 - 0.25$39235
-Streptococcus agalactiae$Eravacycline$0$0$0$0$0$0$2$0$29$27$0$0$0$0$0$0$0$0$0$0$0$0$0$0.125$approved$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$0.095747041169886$99.9$0.031$-3.1607829324356$0.33645944901751$0.125$0.06 - 0.25$39236
-Streptococcus agalactiae$Eravacycline$0$0$0$0$0$0$0$4$161$217$17$0$0$0$0$0$0$0$0$0$0$0$0$0.125$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$0.099866174459815$99.9$0.063$-3.1607829324356$0.33645944901751$0.125$0.06 - 0.25$39237
-Streptococcus agalactiae$Eravacycline$0$0$0$0$0$0$0$0$228$33$0$0$0$0$0$0$0$0$0$0$0$0$0$0.125$rejected$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.125$$$$$0.125$$39238
-Streptococcus anginosus$Eravacycline$0$0$0$0$13$10$28$0$8$2$0$0$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$$$$$$$$39239
-Streptococcus anginosus$Eravacycline$0$0$0$0$0$0$0$0$28$18$1$0$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$$$$$$$$39240
-Streptococcus anginosus$Eravacycline$0$0$0$0$0$0$5$0$18$2$0$0$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$$$$$$$$39241
-Streptococcus anginosus$Eravacycline$0$0$0$0$1$1$1$7$2$0$0$0$0$0$0$0$0$0$0$0$0$0$0$-$rejected$EDL BMD, Eravacycline project 2019.$2024-03-05 08:16:57$jenny$$$$$$$$54953
-Streptococcus anginosus$Eravacycline$0$0$0$4$4$4$18$50$45$6$0$0$0$0$0$0$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66120
-Streptococcus constellatus$Eravacycline$0$0$0$4$3$1$8$4$7$0$0$0$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66121
-Streptococcus dysgalactiae$Eravacycline$0$0$0$0$0$0$0$0$49$27$17$1$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$$$$$$$$39242
-Streptococcus dysgalactiae$Eravacycline$0$0$0$0$0$0$0$0$26$4$3$1$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$$$$$$$$39243
-Streptococcus gordonii$Eravacycline$0$0$0$0$0$0$1$1$0$0$0$0$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66122
-Streptococcus intermedius$Eravacycline$0$0$0$4$1$1$3$0$0$0$0$0$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66123
-Streptococcus mitis$Eravacycline$0$0$0$0$0$0$12$11$1$1$0$0$0$0$0$0$0$0$0$0$0$0$0$-$approved$EDL BMD, Eravacycline project 2019.$2024-03-05 08:16:57$jenny$$$$$$$$54955
-Streptococcus mitis$Eravacycline$0$0$0$0$0$4$13$29$6$0$0$1$0$0$0$0$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66124
-Streptococcus mitis group$Eravacycline$0$0$0$0$0$0$4$7$0$0$0$0$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66111
-Streptococcus oralis$Eravacycline$0$0$0$0$0$0$9$10$1$0$0$0$0$0$0$0$0$0$0$0$0$0$0$-$approved$EDL BMD, Eravacycline project 2019.$2024-03-05 08:16:57$jenny$$$$$$$$54957
-Streptococcus oralis$Eravacycline$0$0$0$0$0$0$3$24$4$3$0$0$0$0$0$0$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66125
-Streptococcus parasanguinis$Eravacycline$0$0$0$0$0$0$0$2$3$2$2$1$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66126
-Streptococcus pneumoniae$Eravacycline$0$0$0$0$7$75$335$4$1$0$0$0$0$0$0$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$0.0091899390602586$99.9$0.008$0$0$-1$$39244
-Streptococcus pneumoniae$Eravacycline$0$0$0$0$7$0$63$43$4$0$0$0$0$0$0$0$0$0$0$0$0$0$0$ID$approved$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$0.023542533418147$99.9$0.008$0$0$-1$$39245
-Streptococcus pneumoniae$Eravacycline$0$0$0$2$0$20$386$166$4$0$0$0$0$0$0$0$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66127
-Streptococcus pyogenes$Eravacycline$0$0$0$0$0$0$0$17$42$4$1$0$0$0$0$0$0$0$0$0$0$0$0$0.06$approved$Microdilution, Micromyx 05122009$2020-05-30 23:47:29$gukah$0.051897522736468$99.9$0.031$-4.3389355267589$0.35718583831239$0.06$0.03 - 0.125$39246
-Streptococcus pyogenes$Eravacycline$0$0$0$0$1$0$5$19$21$0$0$0$0$0$0$0$0$0$0$0$0$0$0$0.06$approved$Microdilution, Surveillance CANWARD 2014$2020-05-30 23:47:29$gukah$0.068022667280095$99.9$0.031$-4.3389355267589$0.35718583831239$0.06$0.03 - 0.125$39247
-Streptococcus pyogenes$Eravacycline$0$0$0$0$0$2$38$7$19$4$0$0$0$0$0$0$0$0$0$0$0$0$0$0.064$rejected$Microdilution, Surveillance IHMA 2013-2014$2020-05-30 23:47:29$gukah$0.064$$$$$0.064$$39248
-Streptococcus pyogenes$Eravacycline$0$0$0$0$0$0$0$21$272$28$0$0$0$0$0$0$0$0$0$0$0$0$0$0.06$approved$Microdilution, Surveillance IHMA 2015$2020-05-30 23:47:29$gukah$0.047492243503615$99.9$0.031$-4.3389355267589$0.35718583831239$0.06$0.03 - 0.125$39249
-Streptococcus pyogenes$Eravacycline$0$0$0$0$0$0$1$0$118$3$0$0$0$0$0$0$0$0$0$0$0$0$0$0.06$approved$Microdilution, Surveillance IHMA 2016$2020-05-30 23:47:29$gukah$0.037348608713186$99.9$0.031$-4.3389355267589$0.35718583831239$0.06$0.03 - 0.125$39250
-Streptococcus salivarius$Eravacycline$0$0$0$0$0$0$12$44$9$1$0$0$0$0$0$0$0$0$0$0$0$0$0$-$approved$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66128
-Streptococcus salivarius group$Eravacycline$0$0$0$0$1$0$4$9$0$0$0$0$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Eravacycline study$2026-11-04 10:44:01$gukah$$$$$$$$66112
-Streptococcus sanguinis$Eravacycline$0$0$0$0$0$0$2$1$1$0$0$0$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66129
-Streptococcus vestibularis$Eravacycline$0$0$0$0$0$0$7$7$0$0$0$0$0$0$0$0$0$0$0$0$0$0$0$-$rejected$Eravacycline study$2026-11-04 10:44:53$gukah$$$$$$$$66130
+,Species,Agent,0.000125,0.00024,0.0005,0.001,0.002,0.004,0.008,0.016,0.03,0.06,0.125,0.25,0.5,1,2,4,8,16,32,64,128,256,512,ECOFF,Status,Comments,Date,User,ECOFF of individual distribution,Percentage used for individual ECOFF,Wild-type mode of individual distribution,Exact mean ECOFF for aggregated distributions,SD of the exact mean of aggregated distributions,Consensus ECOFF for the species/agent* on aggregated distributions (ID = insufficient data),Confidence interval,Distribution ID
+0,Acinetobacter baumannii,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,4,10,9,2,4,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,2.884345834,99.9,0.5,0,0,-1,,39329
+1,Acinetobacter baumannii,Eravacycline,0,0,0,0,0,0,0,11,124,341,274,211,652,574,148,14,2,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:43,gukah,,,,,,,,66089
+2,Acinetobacter lwoffii,Eravacycline,0,0,0,0,0,0,0,0,3,7,14,5,0,0,0,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Eurofins 500951",30/05/2020 23:47,gukah,0.512116825,99.9,0.125,0,0,-1,,39330
+3,Bacteroides (Phocaeicola) vulgatus,Eravacycline,0,0,0,0,0,0,0,0,0,4,9,5,2,1,0,0,0,0,0,0,0,0,0,"ID",approved,"Agar dilution, Citron",30/05/2020 23:47,gukah,0.633581338,99.9,0.125,0,0,-1,,39350
+4,Bacteroides (Phocaeicola) vulgatus,Eravacycline,0,0,0,0,0,0,0,0,0,2,9,5,2,0,0,0,0,0,0,0,0,0,0,"ID",approved,"Agar dilution, Syndman",30/05/2020 23:47,gukah,0.388361344,99.9,0.125,0,0,-1,,39351
+5,Bacteroides fragilis,Eravacycline,0,0,0,0,0,0,0,0,0,8,38,56,47,15,21,8,5,0,0,0,0,0,0,1,approved,"Agar dilution, IHMA 2340",30/05/2020 23:47,gukah,2.006856035,99.9,0.25,0.234113055,0.990183378,1,0.125 - 8,39341
+6,Bacteroides fragilis,Eravacycline,0,0,0,0,0,0,0,0,0,1,6,6,1,3,7,1,0,0,0,0,0,0,0,1,approved,"Agar dilution, Citron",30/05/2020 23:47,gukah,0.542380165,99.9,2,0.234113055,0.990183378,1,0.125 - 8,39342
+7,Bacteroides fragilis,Eravacycline,0,0,0,0,0,0,0,0,1,1,12,42,36,11,5,2,0,0,0,0,0,0,0,1,approved,"Agar dilution, Syndman",30/05/2020 23:47,gukah,1.494875893,99.9,0.25,0.234113055,0.990183378,1,0.125 - 8,39343
+8,Bacteroides ovatus,Eravacycline,0,0,0,0,0,0,0,0,0,3,7,7,9,4,0,0,0,0,0,0,0,0,0,"ID",approved,"Agar dilution, Snydman",30/05/2020 23:47,gukah,5.055296957,99.9,0.5,0,0,-1,,39344
+9,Bacteroides thetaiotaomicron,Eravacycline,0,0,0,0,0,0,0,0,1,7,10,10,12,13,6,2,1,0,0,0,0,0,0,-,rejected,"Agar dilution, IHMA 2340",30/05/2020 23:47,gukah,,,,,,,,39345
+10,Bacteroides thetaiotaomicron,Eravacycline,0,0,0,0,0,0,0,0,0,0,1,4,15,0,0,4,0,0,0,0,0,0,0,"ID",approved,"Agar dilution, Citron",30/05/2020 23:47,gukah,0.462729825,99.9,0.5,0,0,-1,,39346
+11,Bacteroides thetaiotaomicron,Eravacycline,0,0,0,0,0,0,0,0,0,3,7,27,21,9,2,1,0,0,0,0,0,0,0,"ID",approved,"Agar dilution, Syndman",30/05/2020 23:47,gukah,1.960635483,99.9,0.25,0,0,-1,,39347
+12,Bacteroides uniformis,Eravacycline,0,0,0,0,0,0,0,0,7,1,1,2,1,3,1,0,0,0,0,0,0,0,0,"ID",approved,"Agar dilution, IHMA 2340",30/05/2020 23:47,gukah,0.041595969,99.9,0.031,0,0,-1,,39348
+13,Bacteroides uniformis,Eravacycline,0,0,0,0,0,0,0,0,0,1,5,3,2,4,0,0,0,0,0,0,0,0,0,"ID",approved,"Agar dilution, Syndman",30/05/2020 23:47,gukah,0.797651798,99.9,0.125,0,0,-1,,39349
+14,Citrobacter braakii,Eravacycline,0,0,0,0,0,0,0,22,0,1,14,4,1,2,0,0,0,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,,,,,,,,39261
+15,Citrobacter freundii,Eravacycline,0,0,0,0,0,0,0,2,0,1,21,21,7,0,0,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Eurofin 100851",30/05/2020 23:47,gukah,0.688425831,99.9,0.125,0,0,-1,,39262
+16,Citrobacter freundii,Eravacycline,0,0,0,0,0,0,0,0,0,0,2,7,26,9,6,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,1.355481826,99.9,0.5,0,0,-1,,39263
+17,Citrobacter freundii,Eravacycline,0,0,0,0,0,0,0,57,0,1,64,181,23,14,2,1,0,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,,,,,,,,39264
+18,Citrobacter freundii,Eravacycline,0,0,0,0,0,0,0,69,0,0,7,113,73,15,11,2,0,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,,,,,,,,39265
+19,Citrobacter freundii,Eravacycline,0,0,0,0,0,0,0,74,0,4,92,69,32,15,6,1,0,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,,,,,,,,39266
+20,Citrobacter freundii,Eravacycline,0,0,0,0,0,0,0,0,0,1,26,282,120,24,6,3,0,0,0,0,0,0,0,-,approved,IHMA 2018,23/04/2025 04:33,jotur,,,,,,,,62475
+21,Citrobacter freundii,Eravacycline,0,0,0,0,0,0,0,0,0,1,23,294,86,30,10,2,0,0,0,0,0,0,0,-,approved,IHMA 2019,23/04/2025 04:33,jotur,,,,,,,,62476
+22,Citrobacter freundii,Eravacycline,0,0,0,0,0,0,0,0,0,3,49,224,44,17,8,2,0,0,0,0,0,0,0,-,approved,IHMA 2020,23/04/2025 04:33,jotur,,,,,,,,62477
+23,Citrobacter freundii,Eravacycline,0,0,0,0,0,0,0,0,0,1,116,274,51,18,7,1,0,0,0,0,0,0,0,-,approved,IHMA 2021,23/04/2025 04:33,jotur,,,,,,,,62478
+24,Citrobacter freundii,Eravacycline,0,0,0,0,0,0,0,0,0,2,81,270,44,11,6,0,0,0,0,0,0,0,0,-,approved,IHMA 2022,23/04/2025 04:33,jotur,,,,,,,,62479
+25,Citrobacter freundii,Eravacycline,0,0,0,0,0,0,0,0,0,8,295,1344,345,101,37,8,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66090
+26,Citrobacter koseri,Eravacycline,0,0,0,0,0,0,0,7,0,0,94,106,17,1,0,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,0.531874536,99.9,0.25,0,0,-1,,39267
+27,Citrobacter koseri,Eravacycline,0,0,0,0,0,0,0,9,0,1,67,82,17,3,0,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,0.61823282,99.9,0.25,0,0,-1,,39268
+28,Citrobacter koseri,Eravacycline,0,0,0,0,0,0,0,260,0,3,96,20,7,0,0,0,0,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,,,,,,,,39269
+29,Citrobacter koseri,Eravacycline,0,0,0,0,0,0,0,0,0,16,871,699,99,9,1,0,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66091
+30,Clostridioides difficile,Eravacycline,0,0,0,0,0,1,1,0,70,12,0,1,5,0,0,0,0,0,0,0,0,0,0,"ID",rejected,"Agar dilution, IHMA 2340",30/05/2020 23:47,gukah,0.049499871,99.9,0.031,0,0,-1,,39352
+31,Clostridioides difficile,Eravacycline,0,0,0,0,0,0,1,0,22,43,9,1,0,0,0,0,0,0,0,0,0,0,0,"ID",approved,"Agar dilution, Syndman",30/05/2020 23:47,gukah,0.141922178,99.9,0.063,0,0,-1,,39353
+32,Clostridium innocuum,Eravacycline,0,0,0,0,0,0,2,0,13,4,1,0,0,0,0,0,0,0,0,0,0,0,0,"ID",rejected,"Agar dilution, IHMA 2340",30/05/2020 23:47,gukah,0.071334243,99.9,0.031,0,0,-1,,39354
+33,Clostridium perfringens,Eravacycline,0,0,0,0,0,0,0,0,22,14,10,13,11,3,1,0,0,0,0,0,0,0,0,-,rejected,"Agar dilution, IHMA 2340",30/05/2020 23:47,gukah,,,,,,,,39355
+34,Clostridium perfringens,Eravacycline,0,0,0,0,0,0,0,0,1,2,5,1,4,2,0,0,0,0,0,0,0,0,0,-,rejected,"Agar dilution, Syndman",30/05/2020 23:47,gukah,,,,,,,,39356
+35,Enterobacter asburiae,Eravacycline,0,0,0,0,0,0,0,14,0,0,7,26,17,1,1,0,0,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,,,,,,,,39274
+36,Enterobacter asburiae,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,-,rejected,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66092
+37,Enterobacter cloacae,Eravacycline,0,0,0,0,0,0,0,6,0,0,0,2,14,5,7,1,0,0,0,0,0,0,0,2,approved,"Microdilution, Eurofins 500951",30/05/2020 23:47,gukah,1.135838647,99.9,0.5,0.162187112,0.647749368,2,0.5 - 2,39275
+38,Enterobacter cloacae,Eravacycline,0,0,0,0,0,0,0,2,1,3,0,16,21,6,5,0,0,0,0,0,0,0,0,2,approved,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,2.294195825,99.9,0.5,0.162187112,0.647749368,2,0.5 - 2,39276
+39,Enterobacter cloacae,Eravacycline,0,0,0,0,0,0,0,0,0,1,1,16,44,18,1,3,2,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,1.52619798,99.9,0.5,0.162187112,0.647749368,2,0.5 - 2,39277
+40,Enterobacter cloacae,Eravacycline,0,0,0,0,0,0,0,0,0,0,3,96,330,38,11,13,4,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,0.855031769,99.9,0.5,0.162187112,0.647749368,2,0.5 - 2,39278
+41,Enterobacter cloacae,Eravacycline,0,0,0,0,0,0,0,0,0,0,8,159,233,20,15,5,0,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,0.847413007,99.9,0.5,0.162187112,0.647749368,2,0.5 - 2,39279
+42,Enterobacter cloacae,Eravacycline,0,0,0,0,0,0,0,0,0,1,25,208,118,22,9,7,1,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.68124564,99.9,0.25,0.162187112,0.647749368,2,0.5 - 2,39280
+43,Enterobacter cloacae,Eravacycline,0,0,0,0,0,0,0,0,0,1,3,280,172,22,13,14,3,0,0,0,0,0,0,-,approved,IHMA 2018,23/04/2025 04:33,jotur,,,,,,,,62480
+44,Enterobacter cloacae,Eravacycline,0,0,0,0,0,0,0,0,0,1,1,219,237,26,15,12,2,0,0,0,0,0,0,-,approved,IHMA 2019,23/04/2025 04:33,jotur,,,,,,,,62481
+45,Enterobacter cloacae,Eravacycline,0,0,0,0,0,0,0,0,1,1,12,278,112,25,8,17,2,0,0,0,0,0,0,-,approved,IHMA 2020,23/04/2025 04:33,jotur,,,,,,,,62482
+46,Enterobacter cloacae,Eravacycline,0,0,0,0,0,0,0,0,1,0,15,278,64,19,13,12,0,3,0,0,0,0,0,-,approved,IHMA 2021,23/04/2025 04:33,jotur,,,,,,,,62483
+47,Enterobacter cloacae,Eravacycline,0,0,0,0,0,0,0,0,0,0,11,283,78,13,7,3,1,0,0,0,0,0,0,-,approved,IHMA 2022,23/04/2025 04:33,jotur,,,,,,,,62484
+48,Enterobacter cloacae,Eravacycline,0,0,0,0,0,0,0,0,2,3,42,1339,661,105,56,58,8,3,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66093
+49,Enterococcus faecalis,Eravacycline,0,0,0,0,0,0,0,3,7,53,36,0,0,0,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,0.213491873,99.9,0.063,-2.909848172,0.717292514,0.25,0.06 - 0.25,39251
+50,Enterococcus faecalis,Eravacycline,0,0,0,0,0,0,3,0,32,52,24,0,0,0,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,0.240577605,99.9,0.063,-2.909848172,0.717292514,0.25,0.06 - 0.25,39252
+51,Enterococcus faecalis,Eravacycline,0,0,0,0,0,0,1,2,112,352,23,3,3,0,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,0.094208963,99.9,0.063,-2.909848172,0.717292514,0.25,0.06 - 0.25,39253
+52,Enterococcus faecalis,Eravacycline,0,0,0,0,0,0,1,2,169,228,5,0,1,0,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,0.081148363,99.9,0.063,-2.909848172,0.717292514,0.25,0.06 - 0.25,39254
+53,Enterococcus faecalis,Eravacycline,0,0,0,0,0,0,0,1,53,178,20,0,0,0,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.106226667,99.9,0.063,-2.909848172,0.717292514,0.25,0.06 - 0.25,39255
+54,Enterococcus faecalis,Eravacycline,0,0,0,0,0,0,1,12,16,14,2,3,4,0,0,0,0,0,0,0,0,0,0,-,approved,"EDL BMD, Eravacycline project 2019.",05/03/2024 08:16,jenny,,,,,,,,54949
+55,Enterococcus faecalis,Eravacycline,0,0,0,1,0,3,16,187,986,1092,147,5,5,0,0,0,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66094
+56,Enterococcus faecium,Eravacycline,0,0,0,0,0,0,0,19,33,51,9,0,1,0,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,0.231928035,99.9,0.063,-2.964042399,0.984661379,0.25,0.03 - 0.5,39256
+57,Enterococcus faecium,Eravacycline,0,0,0,0,0,0,2,2,16,18,6,0,0,0,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,0.211595709,99.9,0.063,-2.964042399,0.984661379,0.25,0.03 - 0.5,39257
+58,Enterococcus faecium,Eravacycline,0,0,0,0,0,0,2,0,174,247,15,8,7,1,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,0.101313552,99.9,0.063,-2.964042399,0.984661379,0.25,0.03 - 0.5,39258
+59,Enterococcus faecium,Eravacycline,0,0,0,0,0,0,0,0,165,53,4,2,1,1,0,0,0,0,0,0,0,0,0,0.125,rejected,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,0.125,,,,,0.125,,39259
+60,Enterococcus faecium,Eravacycline,0,0,0,0,0,0,2,1,112,30,3,1,1,0,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.054251241,99.9,0.031,-2.964042399,0.984661379,0.25,0.03 - 0.5,39260
+61,Enterococcus faecium,Eravacycline,0,0,0,0,0,0,0,16,12,7,2,2,7,4,0,0,0,0,0,0,0,0,0,-,rejected,"EDL BMD, Eravacycline project 2019.",05/03/2024 08:16,jenny,,,,,,,,54951
+62,Enterococcus faecium,Eravacycline,0,0,0,0,0,1,14,457,1196,429,74,25,12,4,2,0,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66095
+63,Escherichia coli,Eravacycline,0,0,0,0,0,0,0,0,0,0,16,30,6,2,0,1,0,0,0,0,0,0,0,0.5,approved,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,0.544238765,99.9,0.25,-1.331742364,0.418777351,0.5,0.25 - 1,39281
+64,Escherichia coli,Eravacycline,0,0,0,0,0,0,0,7,0,5,17,13,2,0,0,0,0,0,0,0,0,0,0,0.5,approved,"Microdilution, Eurofins 500951 Creighton",30/05/2020 23:47,gukah,0.545146107,99.9,0.125,-1.331742364,0.418777351,0.5,0.25 - 1,39282
+65,Escherichia coli,Eravacycline,0,0,0,0,0,0,0,14,0,25,307,135,28,3,4,0,0,0,0,0,0,0,0,0.5,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,0.322513962,99.9,0.125,-1.331742364,0.418777351,0.5,0.25 - 1,39283
+66,Escherichia coli,Eravacycline,0,0,0,0,0,0,0,0,0,15,243,185,40,11,0,0,0,0,0,0,0,0,0,0.5,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,0.3382829,99.9,0.125,-1.331742364,0.418777351,0.5,0.25 - 1,39284
+67,Escherichia coli,Eravacycline,0,0,0,0,0,0,0,0,2,94,301,93,11,1,1,0,0,0,0,0,0,0,0,0.5,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.305771536,99.9,0.125,-1.331742364,0.418777351,0.5,0.25 - 1,39285
+68,Escherichia coli,Eravacycline,0,0,0,0,0,0,0,0,0,23,54,13,9,3,0,0,0,0,0,0,0,0,0,-,approved,"EDL BMD, Eravacycline project 2019.",05/03/2024 08:16,jenny,,,,,,,,54945
+69,Escherichia coli,Eravacycline,0,0,0,0,0,0,0,1,0,21,249,220,18,5,1,0,0,0,0,0,0,0,0,-,approved,IHMA 2018,23/04/2025 04:33,jotur,,,,,,,,62485
+70,Escherichia coli,Eravacycline,0,0,0,0,0,0,0,0,0,38,238,204,28,4,2,0,0,0,0,0,0,0,0,-,approved,IHMA 2019,23/04/2025 04:33,jotur,,,,,,,,62486
+71,Escherichia coli,Eravacycline,0,0,0,0,0,0,0,1,1,59,308,152,9,0,1,1,1,0,0,0,0,0,0,-,approved,IHMA 2020,23/04/2025 04:33,jotur,,,,,,,,62487
+72,Escherichia coli,Eravacycline,0,0,0,0,0,0,0,0,2,116,290,116,4,0,0,0,0,0,0,0,0,0,0,-,approved,IHMA 2021,23/04/2025 04:33,jotur,,,,,,,,62488
+73,Escherichia coli,Eravacycline,0,0,0,0,0,0,0,1,2,93,349,130,5,0,1,0,0,0,0,0,0,0,0,-,approved,IHMA 2022,23/04/2025 04:33,jotur,,,,,,,,62489
+74,Escherichia coli,Eravacycline,0,0,0,0,0,0,0,1,1,34,241,266,25,3,2,1,0,1,0,0,0,0,0,-,approved,"ESBL-positive, ervacycline study",04/11/2026 10:44,gukah,,,,,,,,66096
+75,Escherichia coli,Eravacycline,0,0,0,0,0,0,0,2,4,293,1193,557,39,6,3,0,0,0,0,0,0,0,0,-,approved,"ESBL-negative, eravacycline study",04/11/2026 10:44,gukah,,,,,,,,66097
+76,Haemophilus influenzae,Eravacycline,0,0,0,0,0,0,1,0,0,5,39,4,1,0,0,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Eurofin 100851",30/05/2020 23:47,gukah,0.20322659,99.9,0.125,0,0,-1,,39286
+77,Haemophilus influenzae,Eravacycline,0,0,0,0,0,0,0,5,15,27,225,211,14,0,0,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,0.501382115,99.9,0.125,0,0,-1,,39287
+78,Haemophilus influenzae,Eravacycline,0,0,0,0,0,0,0,4,8,126,227,16,1,0,0,0,0,0,0,0,0,0,0,-,approved,"BL-negat ive, eravacycline study",04/11/2026 10:44,gukah,,,,,,,,66098
+79,Haemophilus influenzae,Eravacycline,0,0,0,0,0,0,0,0,0,35,108,16,1,0,0,0,1,0,0,0,0,0,0,-,approved,"BL-positive, eravacycline study",04/11/2026 10:44,gukah,,,,,,,,66099
+80,Hafnia alvei,Eravacycline,0,0,0,0,0,0,0,11,0,0,0,7,7,4,0,0,0,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,,,,,,,,39288
+81,Klebsiella aerogenes,Eravacycline,0,0,0,0,0,0,0,42,0,0,0,27,1,1,1,0,0,0,0,0,0,0,0,-,rejected,"Microdilution, Eurofins 500951",30/05/2020 23:47,gukah,,,,,,,,39270
+82,Klebsiella aerogenes,Eravacycline,0,0,0,0,0,0,0,136,0,0,8,230,216,24,12,7,2,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,,,,,,,,39271
+83,Klebsiella aerogenes,Eravacycline,0,0,0,0,0,0,0,0,0,0,8,186,31,8,4,7,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,0.403555986,99.9,0.25,0,0,-1,,39272
+84,Klebsiella aerogenes,Eravacycline,0,0,0,0,0,0,0,1,0,0,69,103,27,4,2,5,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.66735009,99.9,0.25,0,0,-1,,39273
+85,Klebsiella aerogenes,Eravacycline,0,0,0,0,0,0,0,0,2,4,237,1812,161,70,56,29,1,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66100
+86,Klebsiella oxytoca,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,16,8,4,2,0,0,0,0,0,0,0,0,0.5,rejected,"Microdilution, Eurofins 500951",30/05/2020 23:47,gukah,0.5,,,,,0.5,,39289
+87,Klebsiella oxytoca,Eravacycline,0,0,0,0,0,0,0,0,0,5,0,31,6,1,0,0,0,0,0,0,0,0,0,0.25,rejected,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,0.058670172,99.9,0.25,-2.135283856,1.3854942,0.25,0.03 - 2,39290
+88,Klebsiella oxytoca,Eravacycline,0,0,0,0,0,0,0,0,0,1,134,307,29,17,8,0,1,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,0.415961393,99.9,0.25,-2.135283856,1.3854942,0.25,0.03 - 2,39291
+89,Klebsiella oxytoca,Eravacycline,0,0,0,0,0,0,0,0,0,0,129,234,34,17,4,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,0.482760963,99.9,0.25,-2.135283856,1.3854942,0.25,0.03 - 2,39292
+90,Klebsiella oxytoca,Eravacycline,0,0,0,0,0,0,0,0,0,16,202,46,13,6,2,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.227855495,99.9,0.125,-2.135283856,1.3854942,0.25,0.03 - 2,39293
+91,Klebsiella oxytoca,Eravacycline,0,0,0,0,0,0,0,0,0,2,134,323,24,22,2,1,0,0,0,0,0,0,0,-,approved,IHMA 2018,23/04/2025 04:33,jotur,,,,,,,,62490
+92,Klebsiella oxytoca,Eravacycline,0,0,0,0,0,0,0,0,0,4,95,369,16,13,5,1,0,0,0,0,0,0,0,-,approved,IHMA 2019,23/04/2025 04:33,jotur,,,,,,,,62491
+93,Klebsiella oxytoca,Eravacycline,0,0,0,0,0,0,0,0,1,2,279,197,17,10,3,0,0,0,0,0,0,0,0,-,approved,IHMA 2020,23/04/2025 04:33,jotur,,,,,,,,62492
+94,Klebsiella oxytoca,Eravacycline,0,0,0,0,0,0,0,0,0,11,344,92,7,12,3,0,0,0,0,0,0,0,0,-,approved,IHMA 2021,23/04/2025 04:33,jotur,,,,,,,,62493
+95,Klebsiella oxytoca,Eravacycline,0,0,0,0,0,0,0,0,0,1,337,162,19,8,2,0,0,0,0,0,0,0,0,-,approved,IHMA 2022,23/04/2025 04:33,jotur,,,,,,,,62494
+96,Klebsiella oxytoca,Eravacycline,0,0,0,0,0,0,0,0,0,1,43,81,15,18,5,2,0,0,0,0,0,0,0,-,approved,"ESBL-positive, eravacycline study",04/11/2026 10:44,gukah,,,,,,,,66101
+97,Klebsiella oxytoca,Eravacycline,0,0,0,0,0,0,0,0,1,19,1146,1062,68,47,10,0,0,0,0,0,0,0,0,-,approved,"ESBL-negative, eravacycline study",04/11/2026 10:44,gukah,,,,,,,,66102
+98,Klebsiella pneumoniae,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,17,21,9,5,2,1,0,0,0,0,0,0,2,approved,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,2.786095432,99.9,0.5,0.284379075,1.031324249,2,0.5 - 4,39294
+99,Klebsiella pneumoniae,Eravacycline,0,0,0,0,0,0,0,0,0,0,1,9,7,6,1,0,0,0,0,0,0,0,0,2,approved,"Microdilution, Eurofins 500951 Creighton",30/05/2020 23:47,gukah,2.814079871,99.9,0.25,0.284379075,1.031324249,2,0.5 - 4,39295
+100,Klebsiella pneumoniae,Eravacycline,0,0,0,0,0,0,0,0,0,4,2,58,99,12,5,4,0,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,0.965780565,99.9,0.5,0.284379075,1.031324249,2,0.5 - 4,39296
+101,Klebsiella pneumoniae,Eravacycline,0,0,0,0,0,0,0,0,0,0,16,196,179,62,34,7,3,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,1.252899923,99.9,0.25,0.284379075,1.031324249,2,0.5 - 4,39297
+102,Klebsiella pneumoniae,Eravacycline,0,0,0,0,0,0,0,0,0,0,15,303,115,26,21,5,1,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,0.503651446,99.9,0.25,0.284379075,1.031324249,2,0.5 - 4,39298
+103,Klebsiella pneumoniae,Eravacycline,0,0,0,0,0,0,0,0,0,1,114,247,84,33,22,9,2,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.682939849,99.9,0.25,0.284379075,1.031324249,2,0.5 - 4,39299
+104,Klebsiella pneumoniae,Eravacycline,0,0,0,0,0,0,0,0,0,0,18,332,98,45,30,9,0,1,0,0,0,0,0,-,approved,IHMA 2018,23/04/2025 04:33,jotur,,,,,,,,62495
+105,Klebsiella pneumoniae,Eravacycline,0,0,0,0,0,0,0,0,0,1,16,332,105,36,15,4,1,0,0,0,0,0,0,-,approved,IHMA 2019,23/04/2025 04:33,jotur,,,,,,,,62496
+106,Klebsiella pneumoniae,Eravacycline,0,0,0,0,0,0,0,0,0,1,19,350,82,29,18,14,0,0,0,0,0,0,0,-,approved,IHMA 2020,23/04/2025 04:33,jotur,,,,,,,,62497
+107,Klebsiella pneumoniae,Eravacycline,0,0,0,0,0,0,0,0,0,4,55,358,46,24,25,8,0,0,0,0,0,0,0,-,approved,IHMA 2021,23/04/2025 04:33,jotur,,,,,,,,62498
+108,Klebsiella pneumoniae,Eravacycline,0,0,0,0,0,0,0,0,1,2,60,545,91,39,17,6,0,0,0,0,0,0,0,-,approved,IHMA 2022,23/04/2025 04:33,jotur,,,,,,,,62499
+109,Klebsiella pneumoniae,Eravacycline,0,0,0,0,0,0,0,0,0,0,23,309,241,104,30,16,1,0,1,0,0,0,0,-,approved,"ESBL-positive, eravacycline study",04/11/2026 10:44,gukah,,,,,,,,66103
+110,Klebsiella pneumoniae,Eravacycline,0,0,0,0,0,0,0,0,1,8,145,1607,182,68,75,25,1,0,1,0,0,0,0,-,approved,"ESBL-negative, eravacycline study",04/11/2026 10:44,gukah,,,,,,,,66104
+111,Klebsiella variicola,Eravacycline,0,0,0,0,0,0,0,0,0,1,7,33,4,3,1,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.426596984,99.9,0.25,0,0,-1,,39300
+112,Morganella morganii,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,0,6,17,7,0,0,0,0,0,0,0,0,4,approved,"Microdiultion, Eurofins 500951",30/05/2020 23:47,gukah,2.920325007,99.9,1,1.43070387,0.973023674,4,0.5 - 16,39301
+113,Morganella morganii,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,8,30,93,72,11,2,0,0,0,0,0,0,4,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,5.066069158,99.9,1,1.43070387,0.973023674,4,0.5 - 16,39302
+114,Morganella morganii,Eravacycline,0,0,0,0,0,0,0,0,0,0,1,1,42,34,10,4,0,0,0,0,0,0,0,4,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,1.324195286,99.9,0.5,1.43070387,0.973023674,4,0.5 - 16,39303
+115,Morganella morganii,Eravacycline,0,0,0,0,0,0,0,0,0,0,2,27,159,81,29,6,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66105
+116,Peptostreptococcus anaerobius,Eravacycline,0,0,0,0,0,0,0,0,33,5,1,0,1,0,0,0,0,0,0,0,0,0,0,-,rejected,"Agar dilution, IHMA 2340",30/05/2020 23:47,gukah,,,,,,,,39357
+117,Prevotella bivia,Eravacycline,0,0,0,0,0,0,0,0,0,2,15,15,16,13,0,1,0,0,0,0,0,0,0,"ID",approved,"Agar dilution, IHMA 2340",30/05/2020 23:47,gukah,5.606079596,99.9,0.5,0,0,-1,,39358
+118,Proteus mirabilis,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,1,19,27,3,0,0,0,0,0,0,0,0,4,approved,"Microdilution, Eurofins 100851",30/05/2020 23:47,gukah,1.806707355,99.9,1,1.706620581,0.631224689,4,02-Aug,39304
+119,Proteus mirabilis,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,0,2,19,27,0,0,0,0,0,0,0,0,4,approved,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,2.954743121,99.9,2,1.706620581,0.631224689,4,02-Aug,39305
+120,Proteus mirabilis,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,0,1,25,13,2,0,0,0,0,0,0,0,4,approved,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,2.175189704,99.9,1,1.706620581,0.631224689,4,02-Aug,39306
+121,Proteus mirabilis,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,7,53,152,172,23,1,0,0,0,0,0,0,4,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,5.435004136,99.9,2,1.706620581,0.631224689,4,02-Aug,39307
+122,Proteus mirabilis,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,1,10,86,177,34,0,0,0,0,0,0,0,4,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,4.450517825,99.9,2,1.706620581,0.631224689,4,02-Aug,39308
+123,Proteus mirabilis,Eravacycline,0,0,0,0,0,0,0,0,0,0,1,6,23,127,90,19,1,0,0,0,0,0,0,4,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,4.304758682,99.9,1,1.706620581,0.631224689,4,02-Aug,39309
+124,Proteus mirabilis,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,5,10,47,106,29,1,0,0,0,0,0,0,-,approved,"ESBL-positive, eravacycline study",04/11/2026 10:44,gukah,,,,,,,,66106
+125,Proteus mirabilis,Eravacycline,0,0,0,0,0,0,0,0,1,1,4,29,148,856,1073,136,3,0,0,0,0,0,0,-,approved,"ESBL-negative, eravacycline study",04/11/2026 10:44,gukah,,,,,,,,66107
+126,Proteus vulgaris,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,1,10,15,3,0,0,0,0,0,0,0,0,2,approved,"Microdiultion, Eurofins 500951",30/05/2020 23:47,gukah,2.289955305,99.9,1,0.705964102,0.366535955,2,01-Apr,39310
+127,Proteus vulgaris,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,8,14,3,0,0,0,0,0,0,0,0,0,2,approved,"Microdilution, Eurofins 100851",30/05/2020 23:47,gukah,1.13224749,99.9,0.5,0.705964102,0.366535955,2,01-Apr,39311
+128,Proteus vulgaris,Eravacycline,0,0,0,0,0,0,0,0,0,0,1,13,66,123,6,0,0,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,1.779119749,99.9,1,0.705964102,0.366535955,2,01-Apr,39312
+129,Proteus vulgaris,Eravacycline,0,0,0,0,0,0,0,0,0,0,2,4,35,64,2,1,0,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,1.605880089,99.9,1,0.705964102,0.366535955,2,01-Apr,39313
+130,Proteus vulgaris,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,4,31,23,1,0,0,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,1.55917616,99.9,0.5,0.705964102,0.366535955,2,01-Apr,39314
+131,Proteus vulgaris,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,28,201,332,16,1,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66108
+132,Providencia rettgeri,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,1,3,14,30,3,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,4.087461915,99.9,2,0,0,-1,,39315
+133,Providencia rettgeri,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,3,2,14,12,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,9.117753418,99.9,1,0,0,-1,,39316
+134,Providencia rettgeri,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,8,43,210,196,16,3,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66109
+135,Providencia stuartii,Eravacycline,0,0,0,0,0,0,0,0,0,0,1,3,22,16,6,2,0,0,0,0,0,0,0,4,approved,"Microdilution, Eurofins 100851",30/05/2020 23:47,gukah,2.49257436,99.9,0.5,1.651465215,0.660754824,4,01-Aug,39317
+136,Providencia stuartii,Eravacycline,0,0,0,0,0,0,0,0,0,0,1,1,3,30,13,1,1,0,0,0,0,0,0,4,approved,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,2.595629725,99.9,1,1.651465215,0.660754824,4,01-Aug,39318
+137,Providencia stuartii,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,0,13,32,23,9,3,0,0,0,0,0,0,4,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,6.235568145,99.9,1,1.651465215,0.660754824,4,01-Aug,39319
+138,Providencia stuartii,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,2,5,28,9,2,4,0,0,0,0,0,0,4,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,2.414323013,99.9,1,1.651465215,0.660754824,4,01-Aug,39320
+139,Providencia stuartii,Eravacycline,0,0,0,0,0,0,0,0,0,0,3,11,63,213,150,32,4,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66110
+140,Pseudomonas aeruginosa,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,4,27,15,0,0,1,0,0,32,approved,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,25.33385621,99.9,8,4.47663873,0.416980219,32,Aug-64,39331
+141,Pseudomonas aeruginosa,Eravacycline,0,0,0,0,0,0,0,0,0,1,0,2,3,13,15,2,1,0,0,0,0,0,0,32,rejected,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,32,,,,,32,,39332
+142,Pseudomonas aeruginosa,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,0,2,3,8,56,253,141,36,0,0,0,0,32,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,30.62825208,99.9,8,4.47663873,0.416980219,32,Aug-64,39333
+143,Pseudomonas aeruginosa,Eravacycline,0,0,0,0,0,0,0,0,0,0,1,1,5,9,19,222,197,59,9,0,0,0,0,32,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,20.18576652,99.9,4,4.47663873,0.416980219,32,Aug-64,39334
+144,Pseudomonas aeruginosa,Eravacycline,0,0,0,0,0,0,0,2,1,0,1,1,3,13,19,180,199,0,0,0,0,0,0,32,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,15.68705395,99.9,8,4.47663873,0.416980219,32,Aug-64,39335
+145,Salmonella enterica,Eravacycline,0,0,0,0,0,0,0,0,0,0,3,26,1,0,0,0,0,0,0,0,0,0,0,"ID",approved,"Microdiultion, Eurofins 500951",30/05/2020 23:47,gukah,0.330617954,99.9,0.25,0,0,-1,,39321
+146,Serratia marcescens,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,0,11,17,2,0,0,0,0,0,0,0,0,2,approved,"Microdiultion, Eurofins 500951",30/05/2020 23:47,gukah,1.822246174,99.9,1,0.931762531,0.606841958,2,01-Apr,39322
+147,Serratia marcescens,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,2,20,3,0,0,0,0,0,0,0,0,0,2,approved,"Microdilution, Eurofins 100851",30/05/2020 23:47,gukah,0.836573657,99.9,0.5,0.931762531,0.606841958,2,01-Apr,39323
+148,Serratia marcescens,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,0,1,29,17,2,1,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,2.223811357,99.9,1,0.931762531,0.606841958,2,01-Apr,39324
+149,Serratia marcescens,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,0,17,269,184,23,4,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,2.59103729,99.9,1,0.931762531,0.606841958,2,01-Apr,39325
+150,Serratia marcescens,Eravacycline,0,0,0,0,0,0,0,0,0,0,1,1,15,136,59,8,2,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,2.408669366,99.9,1,0.931762531,0.606841958,2,01-Apr,39326
+151,Serratia marcescens,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,4,54,99,21,4,1,0,0,0,0,0,0,2,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,2.277565085,99.9,1,0.931762531,0.606841958,2,01-Apr,39327
+152,Serratia marcescens,Eravacycline,0,0,0,0,0,0,0,0,0,1,1,0,87,177,35,5,1,1,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66113
+153,Shigella spp,Eravacycline,0,0,0,0,0,0,0,0,0,4,12,8,4,1,0,0,0,0,0,0,0,0,0,-,rejected,"Microdiultion, Eurofins 500951",30/05/2020 23:47,gukah,,,,,,,,39328
+154,Staphylococcus aureus,Eravacycline,0,0,0,0,0,0,1,0,29,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.25,rejected,"Microdilution, Eurofins 500951",30/05/2020 23:47,gukah,0.25,,,,,0.25,,39218
+155,Staphylococcus aureus,Eravacycline,0,0,0,0,0,0,0,0,0,56,69,36,2,0,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,0.529344426,99.9,0.125,-2.532543606,0.972918804,0.25,0.06 - 0.5,39219
+156,Staphylococcus aureus,Eravacycline,0,0,0,0,0,0,7,0,108,418,199,26,10,6,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,0.193976499,99.9,0.063,-2.532543606,0.972918804,0.25,0.06 - 0.5,39220
+157,Staphylococcus aureus,Eravacycline,0,0,0,0,0,0,0,5,115,657,156,24,14,9,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,0.126431887,99.9,0.063,-2.532543606,0.972918804,0.25,0.06 - 0.5,39221
+158,Staphylococcus aureus,Eravacycline,0,0,0,0,0,0,0,14,233,236,14,18,14,1,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,0.096409943,99.9,0.063,-2.532543606,0.972918804,0.25,0.06 - 0.5,39222
+159,Staphylococcus aureus,Eravacycline,0,0,0,0,0,0,0,0,67,344,74,8,13,5,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.123218562,99.9,0.063,-2.532543606,0.972918804,0.25,0.06 - 0.5,39223
+160,Staphylococcus aureus,Eravacycline,0,0,0,0,0,0,0,0,20,40,11,13,8,7,1,0,0,0,0,0,0,0,0,-,approved,"EDL BMD, Eravacycline project 2019.",05/03/2024 08:16,jenny,,,,,,,,54947
+161,Staphylococcus aureus MRSA,Eravacycline,0,0,0,0,0,0,3,26,647,464,96,83,27,5,2,0,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66114
+162,Staphylococcus aureus MSSA,Eravacycline,0,0,0,0,0,0,9,63,908,622,64,19,0,1,0,0,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66115
+163,Staphylococcus epidermidis,Eravacycline,0,0,0,0,0,0,0,0,0,53,5,16,27,5,0,0,0,0,0,0,0,0,0,-,rejected,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,,,,,,,,39224
+164,Staphylococcus epidermidis,Eravacycline,0,0,0,0,0,0,8,0,9,18,8,5,3,0,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,0.211651221,99.9,0.063,-2.117349984,0.743293209,0.25,0.06 - 1,39225
+165,Staphylococcus epidermidis,Eravacycline,0,0,0,0,0,0,0,2,13,85,29,46,84,18,0,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,0.144431761,99.9,0.063,-2.117349984,0.743293209,0.25,0.06 - 1,39226
+166,Staphylococcus epidermidis,Eravacycline,0,0,0,0,0,0,0,26,51,43,29,68,21,2,1,0,0,0,0,0,0,0,0,0.25,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.400459819,99.9,0.25,-2.117349984,0.743293209,0.25,0.06 - 1,39227
+167,Staphylococcus epidermidis,Eravacycline,0,0,0,0,0,0,9,139,336,151,327,324,108,19,5,0,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66116
+168,Staphylococcus haemolyticus,Eravacycline,0,0,0,0,0,0,0,6,13,42,26,48,20,7,0,0,0,0,0,0,0,0,0,-,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,,,,,,,,39228
+169,Staphylococcus haemolyticus,Eravacycline,0,0,0,0,0,0,0,1,42,6,28,51,12,3,1,0,0,0,0,0,0,0,0,-,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,,,,,,,,39229
+170,Staphylococcus haemolyticus,Eravacycline,0,0,0,0,0,0,0,5,60,22,22,56,9,4,2,0,0,0,0,0,0,0,0,-,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,,,,,,,,39230
+171,Staphylococcus haemolyticus,Eravacycline,0,0,0,0,0,0,1,32,185,52,105,124,12,5,10,1,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66117
+172,Staphylococcus hominis,Eravacycline,0,0,0,0,0,0,0,1,10,3,1,3,0,1,0,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,0.06341745,99.9,0.031,0,0,-1,,39231
+173,Staphylococcus hominis,Eravacycline,0,0,0,0,0,0,0,1,9,4,1,3,0,0,0,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.074463351,99.9,0.031,0,0,-1,,39232
+174,Staphylococcus saprophyticus,Eravacycline,0,0,0,0,0,0,0,0,0,14,3,2,0,0,0,0,0,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,,,,,,,,39233
+175,Staphylococcus saprophyticus,Eravacycline,0,0,0,0,0,0,0,0,2,12,6,2,0,0,0,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.170209345,99.9,0.063,0,0,-1,,39234
+176,Staphylococcus saprophyticus,Eravacycline,0,0,0,0,0,0,1,2,38,283,47,9,0,1,0,0,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66118
+177,Stenotrophomonas maltophilia,Eravacycline,0,0,0,0,0,0,0,0,0,0,1,15,8,3,1,1,0,0,0,0,0,0,0,4,approved,"Microdiultion, Eurofins 500951",30/05/2020 23:47,gukah,0.589674518,99.9,0.25,1.29868293,1.225644949,4,0.5 - 8,39336
+178,Stenotrophomonas maltophilia,Eravacycline,0,0,0,0,0,0,0,0,0,0,0,3,7,25,7,3,3,1,0,0,0,0,0,4,approved,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,2.590652302,99.9,1,1.29868293,1.225644949,4,0.5 - 8,39337
+179,Stenotrophomonas maltophilia,Eravacycline,0,0,0,0,0,0,0,0,1,1,13,42,43,20,8,1,1,0,0,0,0,0,0,4,approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,2.691528366,99.9,0.5,1.29868293,1.225644949,4,0.5 - 8,39338
+180,Stenotrophomonas maltophilia,Eravacycline,0,0,0,0,0,0,0,0,0,1,3,23,124,238,123,39,8,1,0,0,0,0,0,4,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,4.990086941,99.9,1,1.29868293,1.225644949,4,0.5 - 8,39339
+181,Stenotrophomonas maltophilia,Eravacycline,0,0,0,0,0,0,0,0,0,1,10,44,157,170,60,24,3,0,0,0,0,0,0,4,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,4.391208114,99.9,1,1.29868293,1.225644949,4,0.5 - 8,39340
+182,Stenotrophomonas maltophilia,Eravacycline,0,0,0,0,0,0,0,1,0,3,10,56,177,165,55,21,3,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66119
+183,Streptococcus agalactiae,Eravacycline,0,0,0,0,0,0,0,7,19,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0.125,approved,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,0.146212602,99.9,0.063,-3.160782932,0.336459449,0.125,0.06 - 0.25,39235
+184,Streptococcus agalactiae,Eravacycline,0,0,0,0,0,0,2,0,29,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0.125,approved,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,0.095747041,99.9,0.031,-3.160782932,0.336459449,0.125,0.06 - 0.25,39236
+185,Streptococcus agalactiae,Eravacycline,0,0,0,0,0,0,0,4,161,217,17,0,0,0,0,0,0,0,0,0,0,0,0,0.125,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,0.099866174,99.9,0.063,-3.160782932,0.336459449,0.125,0.06 - 0.25,39237
+186,Streptococcus agalactiae,Eravacycline,0,0,0,0,0,0,0,0,228,33,0,0,0,0,0,0,0,0,0,0,0,0,0,0.125,rejected,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.125,,,,,0.125,,39238
+187,Streptococcus anginosus,Eravacycline,0,0,0,0,13,10,28,0,8,2,0,0,0,0,0,0,0,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,,,,,,,,39239
+188,Streptococcus anginosus,Eravacycline,0,0,0,0,0,0,0,0,28,18,1,0,0,0,0,0,0,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,,,,,,,,39240
+189,Streptococcus anginosus,Eravacycline,0,0,0,0,0,0,5,0,18,2,0,0,0,0,0,0,0,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,,,,,,,,39241
+190,Streptococcus anginosus,Eravacycline,0,0,0,0,1,1,1,7,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,rejected,"EDL BMD, Eravacycline project 2019.",05/03/2024 08:16,jenny,,,,,,,,54953
+191,Streptococcus anginosus,Eravacycline,0,0,0,4,4,4,18,50,45,6,0,0,0,0,0,0,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66120
+192,Streptococcus constellatus,Eravacycline,0,0,0,4,3,1,8,4,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,rejected,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66121
+193,Streptococcus dysgalactiae,Eravacycline,0,0,0,0,0,0,0,0,49,27,17,1,0,0,0,0,0,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,,,,,,,,39242
+194,Streptococcus dysgalactiae,Eravacycline,0,0,0,0,0,0,0,0,26,4,3,1,0,0,0,0,0,0,0,0,0,0,0,-,rejected,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,,,,,,,,39243
+195,Streptococcus gordonii,Eravacycline,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,rejected,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66122
+196,Streptococcus intermedius,Eravacycline,0,0,0,4,1,1,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,rejected,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66123
+197,Streptococcus mitis,Eravacycline,0,0,0,0,0,0,12,11,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,-,approved,"EDL BMD, Eravacycline project 2019.",05/03/2024 08:16,jenny,,,,,,,,54955
+198,Streptococcus mitis,Eravacycline,0,0,0,0,0,4,13,29,6,0,0,1,0,0,0,0,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66124
+199,Streptococcus mitis group,Eravacycline,0,0,0,0,0,0,4,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,rejected,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66111
+200,Streptococcus oralis,Eravacycline,0,0,0,0,0,0,9,10,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,approved,"EDL BMD, Eravacycline project 2019.",05/03/2024 08:16,jenny,,,,,,,,54957
+201,Streptococcus oralis,Eravacycline,0,0,0,0,0,0,3,24,4,3,0,0,0,0,0,0,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66125
+202,Streptococcus parasanguinis,Eravacycline,0,0,0,0,0,0,0,2,3,2,2,1,0,0,0,0,0,0,0,0,0,0,0,-,rejected,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66126
+203,Streptococcus pneumoniae,Eravacycline,0,0,0,0,7,75,335,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,0.009189939,99.9,0.008,0,0,-1,,39244
+204,Streptococcus pneumoniae,Eravacycline,0,0,0,0,7,0,63,43,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"ID",approved,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,0.023542533,99.9,0.008,0,0,-1,,39245
+205,Streptococcus pneumoniae,Eravacycline,0,0,0,0,0,20,386,166,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66127
+206,Streptococcus pyogenes,Eravacycline,0,0,0,0,0,0,0,17,42,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0.06,approved,"Microdilution, Micromyx 05122009",30/05/2020 23:47,gukah,0.051897523,99.9,0.031,-4.338935527,0.357185838,0.06,0.03 - 0.125,39246
+207,Streptococcus pyogenes,Eravacycline,0,0,0,0,1,0,5,19,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.06,approved,"Microdilution, Surveillance CANWARD 2014",30/05/2020 23:47,gukah,0.068022667,99.9,0.031,-4.338935527,0.357185838,0.06,0.03 - 0.125,39247
+208,Streptococcus pyogenes,Eravacycline,0,0,0,0,0,2,38,7,19,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0.064,rejected,"Microdilution, Surveillance IHMA 2013-2014",30/05/2020 23:47,gukah,0.064,,,,,0.064,,39248
+209,Streptococcus pyogenes,Eravacycline,0,0,0,0,0,0,0,21,272,28,0,0,0,0,0,0,0,0,0,0,0,0,0,0.06,approved,"Microdilution, Surveillance IHMA 2015",30/05/2020 23:47,gukah,0.047492244,99.9,0.031,-4.338935527,0.357185838,0.06,0.03 - 0.125,39249
+210,Streptococcus pyogenes,Eravacycline,0,0,0,0,0,0,1,0,118,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0.06,approved,"Microdilution, Surveillance IHMA 2016",30/05/2020 23:47,gukah,0.037348609,99.9,0.031,-4.338935527,0.357185838,0.06,0.03 - 0.125,39250
+211,Streptococcus salivarius,Eravacycline,0,0,0,0,0,0,12,44,9,1,0,0,0,0,0,0,0,0,0,0,0,0,0,-,approved,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66128
+212,Streptococcus salivarius group,Eravacycline,0,0,0,0,1,0,4,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,rejected,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66112
+213,Streptococcus sanguinis,Eravacycline,0,0,0,0,0,0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,rejected,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66129
+214,Streptococcus vestibularis,Eravacycline,0,0,0,0,0,0,7,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-,rejected,Eravacycline study,04/11/2026 10:44,gukah,,,,,,,,66130

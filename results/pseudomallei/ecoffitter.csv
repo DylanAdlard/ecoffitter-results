@@ -1,0 +1,63 @@
+Species,Agent,Distribution ID,Fitted ECOFF
+Burkholderia pseudomallei,Amoxicillin,54940,12.959174060427989
+Burkholderia pseudomallei,Amoxicillin-clavulanic acid (fixed),44070,3.18579301004563
+Burkholderia pseudomallei,Amoxicillin-clavulanic acid (fixed),44071,2.7890011423014944
+Burkholderia pseudomallei,Amoxicillin-clavulanic acid (fixed),44072,7.3620447782611595
+Burkholderia pseudomallei,Amoxicillin-clavulanic acid (fixed),44073,3.3369545074918907
+Burkholderia pseudomallei,Amoxicillin-clavulanic acid (fixed),44074,5.785407635083723
+Burkholderia pseudomallei,Amoxicillin-clavulanic acid (fixed),44075,7.326608755858503
+Burkholderia pseudomallei,Amoxicillin-clavulanic acid (fixed),44076,6.185788354053071
+Burkholderia pseudomallei,Cefepime,54938,87.77476957436052
+Burkholderia pseudomallei,Ceftazidime,44078,5.1588368196050585
+Burkholderia pseudomallei,Ceftazidime,44079,7.101301350549701
+Burkholderia pseudomallei,Ceftazidime,44080,6.058621132403113
+Burkholderia pseudomallei,Ceftazidime,44081,4.089285770409116
+Burkholderia pseudomallei,Ceftazidime,44082,6.619744867756656
+Burkholderia pseudomallei,Ceftazidime,44083,8.042103566315243
+Burkholderia pseudomallei,Ceftazidime,44084,5.584352267553614
+Burkholderia pseudomallei,Ceftazidime,54939,12.679400413133727
+Burkholderia pseudomallei,Chloramphenicol,44118,6.823198924187251
+Burkholderia pseudomallei,Chloramphenicol,44119,7.480096680232165
+Burkholderia pseudomallei,Chloramphenicol,44120,6.864917551897967
+Burkholderia pseudomallei,Chloramphenicol,44121,4.642127212607527
+Burkholderia pseudomallei,Chloramphenicol,44122,6.178572004995702
+Burkholderia pseudomallei,Chloramphenicol,44123,7.348204832740768
+Burkholderia pseudomallei,Chloramphenicol,44124,6.398687546907597
+Burkholderia pseudomallei,Doxycycline,44102,0.6446743706634969
+Burkholderia pseudomallei,Doxycycline,44103,0.9676785624184061
+Burkholderia pseudomallei,Doxycycline,44104,3.2229497326383703
+Burkholderia pseudomallei,Doxycycline,44105,1.3767365683033532
+Burkholderia pseudomallei,Doxycycline,44106,0.36159979324748326
+Burkholderia pseudomallei,Doxycycline,44107,0.681495336639535
+Burkholderia pseudomallei,Doxycycline,44108,1.31685356210846
+Burkholderia pseudomallei,Imipenem,44085,0.40239989727446385
+Burkholderia pseudomallei,Imipenem,44086,0.5895062810824061
+Burkholderia pseudomallei,Imipenem,44087,0.4871399152118585
+Burkholderia pseudomallei,Imipenem,44088,0.4665192740138554
+Burkholderia pseudomallei,Imipenem,44089,0.9776010506627788
+Burkholderia pseudomallei,Imipenem,44090,1.2549862282158113
+Burkholderia pseudomallei,Imipenem,44091,21.404217890758318
+Burkholderia pseudomallei,Imipenem,44092,0.7225481936293158
+Burkholderia pseudomallei,Meropenem,44094,1.2896557001137499
+Burkholderia pseudomallei,Meropenem,44095,1.2863877597930344
+Burkholderia pseudomallei,Meropenem,44096,0.7155980694088194
+Burkholderia pseudomallei,Meropenem,44097,0.7246123367339609
+Burkholderia pseudomallei,Meropenem,44098,1.6466910292613215
+Burkholderia pseudomallei,Meropenem,44099,5.922394748790861
+Burkholderia pseudomallei,Meropenem,44100,1.6490986912454006
+Burkholderia pseudomallei,Meropenem,54941,2.8895545170257475
+Burkholderia pseudomallei,Tetracycline,44110,2.3479353737406776
+Burkholderia pseudomallei,Tetracycline,44111,3.8874932432845632
+Burkholderia pseudomallei,Tetracycline,44112,5.956345537958239
+Burkholderia pseudomallei,Tetracycline,44113,3.7013558863114513
+Burkholderia pseudomallei,Tetracycline,44114,1.7380096346868432
+Burkholderia pseudomallei,Tetracycline,44115,9.84477636153658
+Burkholderia pseudomallei,Tetracycline,44116,3.2630809496336117
+Burkholderia pseudomallei,Trimethoprim-sulfamethoxazole,44126,0.8251879995954385
+Burkholderia pseudomallei,Trimethoprim-sulfamethoxazole,44127,5.988267005337978
+Burkholderia pseudomallei,Trimethoprim-sulfamethoxazole,44128,2.2172022811235426
+Burkholderia pseudomallei,Trimethoprim-sulfamethoxazole,44129,6.294308657397481
+Burkholderia pseudomallei,Trimethoprim-sulfamethoxazole,44130,10.351042057951743
+Burkholderia pseudomallei,Trimethoprim-sulfamethoxazole,44131,4.935477397364384
+Burkholderia pseudomallei,Trimethoprim-sulfamethoxazole,44132,1.2016391996579507
+Burkholderia pseudomallei,Trimethoprim-sulfamethoxazole,54942,16.42698413080008

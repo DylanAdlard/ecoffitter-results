@@ -137,8 +137,17 @@ def plot_auto_def_distributions(
 
 
 def plot_mae(
-    residual_df, plot_dir, residual_cols, title=None, ylim=None, group_by="Agent"
+    residual_df,
+    plot_dir,
+    residual_cols,
+    title=None,
+    ylim=None,
+    group_by="Agent",
+    *,
+    horizontal=False,
+    group_order=None,
 ):
+    """Plot MAE with bootstrap intervals, using group_order when supplied."""
     display_names = {
         "Amoxicillin-clavulanic acid (ratio)": "Co-amoxiclav",
         "Trimethoprim-sulfamethoxazole": "Co-trimoxazole",
@@ -180,22 +189,32 @@ def plot_mae(
 
     groups = residual_df[group_by].drop_duplicates().tolist()
 
-    group_mae = {
-        value: np.nanmean(
-            np.abs(
-                residual_df.loc[
-                    residual_df[group_by].eq(value), residual_cols
-                ].to_numpy()
+    if group_order is None:
+        group_mae = {
+            value: np.nanmean(
+                np.abs(
+                    residual_df.loc[
+                        residual_df[group_by].eq(value), residual_cols
+                    ].to_numpy()
+                )
             )
-        )
-        for value in groups
-    }
-    groups = sorted(groups, key=lambda value: group_mae[value], reverse=True)
+            for value in groups
+        }
+        groups = sorted(groups, key=lambda value: group_mae[value], reverse=True)
+    else:
+        group_order = list(group_order)
+        if len(group_order) != len(groups) or set(group_order) != set(groups):
+            raise ValueError("group_order must contain each plotted group exactly once")
+        groups = group_order
 
     display_groups = [display_names.get(value, value) for value in groups]
     group_positions = {value: i for i, value in enumerate(groups)}
 
-    fig, ax = plt.subplots(figsize=(max(10, len(groups) * 0.3), 7))
+    if horizontal:
+        figsize = (10, max(7, len(groups) * 0.3))
+    else:
+        figsize = (max(10, len(groups) * 0.3), 7)
+    fig, ax = plt.subplots(figsize=figsize)
 
     offsets = (
         [0] if len(residual_cols) == 1 else np.linspace(-0.2, 0.2, len(residual_cols))
@@ -204,7 +223,7 @@ def plot_mae(
 
     for value in groups:
         group = residual_df[residual_df[group_by] == value]
-        x = group_positions[value]
+        position = group_positions[value]
 
         for residual_col, offset, color in zip(residual_cols, offsets, colors):
             residuals = group[residual_col].to_numpy()
@@ -215,23 +234,36 @@ def plot_mae(
 
             mae = np.mean(np.abs(residuals))
             low, high = bootstrap_mae_ci(residuals)
-            yerr = None if np.isnan(low) else [[mae - low], [high - mae]]
+            error = None if np.isnan(low) else [[mae - low], [high - mae]]
+            if horizontal:
+                coords = (mae, position + offset)
+                error_kwargs = {"xerr": error}
+            else:
+                coords = (position + offset, mae)
+                error_kwargs = {"yerr": error}
 
             ax.errorbar(
-                x + offset,
-                mae,
-                yerr=yerr,
+                *coords,
                 fmt="o",
                 capsize=3,
                 color=color,
-                label=residual_col if x == 0 else None,
+                label=residual_col if position == 0 else None,
+                **error_kwargs,
             )
 
-    ax.axhline(1, color="grey", linestyle="--", linewidth=0.8)
-    ax.set_xticks(range(len(groups)))
-    ax.set_xticklabels(display_groups, rotation=90)
-    ax.set_ylabel("log2(ECOFF) MAE")
-    ax.set_ylim(ylim if ylim else (0, None))
+    mae_limits = ylim if ylim else (0, None)
+    if horizontal:
+        ax.axvline(1, color="grey", linestyle="--", linewidth=0.8)
+        ax.set_yticks(range(len(groups)), display_groups)
+        ax.invert_yaxis()
+        ax.set_xlabel("log2(ECOFF) MAE")
+        ax.set_xlim(mae_limits)
+    else:
+        ax.axhline(1, color="grey", linestyle="--", linewidth=0.8)
+        ax.set_xticks(range(len(groups)))
+        ax.set_xticklabels(display_groups, rotation=90)
+        ax.set_ylabel("log2(ECOFF) MAE")
+        ax.set_ylim(mae_limits)
     ax.legend(frameon=False)
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
@@ -239,6 +271,50 @@ def plot_mae(
     if title is not None:
         ax.set_title(title)
 
+    fig.tight_layout()
+    plt.show()
+
+
+def plot_residuals(
+    residual_df,
+    residual_col="Residual",
+    *,
+    group_by="Agent",
+    horizontal=False,
+    residual_limits=None,
+    threshold=1,
+    title=None,
+):
+    """Plot one point per signed residual, grouped by the given column."""
+    positions, groups = pd.factorize(residual_df[group_by], use_na_sentinel=False)
+    values = residual_df[residual_col]
+    label = "Residual (twofold dilution steps)"
+    group_span = max(3, 0.45 * len(groups) + 1.5)
+    if horizontal:
+        fig, ax = plt.subplots(figsize=(10, group_span))
+        ax.plot(values, positions, "o")
+        ax.set_yticks(range(len(groups)), groups)
+        ax.invert_yaxis()
+        ax.set_xlabel(label)
+        reference_line = ax.axvline
+        set_limits = ax.set_xlim
+    else:
+        fig, ax = plt.subplots(figsize=(max(10, group_span), 7))
+        ax.plot(positions, values, "o")
+        ax.set_xticks(range(len(groups)), groups, rotation=90)
+        ax.set_ylabel(label)
+        reference_line = ax.axhline
+        set_limits = ax.set_ylim
+
+    reference_line(0, color="grey", linewidth=0.8)
+    if threshold is not None:
+        reference_line(threshold, color="grey", linestyle="--", linewidth=0.8)
+    if residual_limits is not None:
+        set_limits(residual_limits)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+    if title is not None:
+        ax.set_title(title)
     fig.tight_layout()
     plt.show()
 
@@ -325,6 +401,7 @@ def plot_distribution(
     observed_data=None,
     park_from_mic=None,
     excel_ecoff=None,
+    groups='Agent'
 ):
     low_log, high_log, weights, fitter, ecoff = fit_data
 
@@ -410,14 +487,14 @@ def plot_distribution(
         )
 
     # Individual-distribution ECOFF from Excel
-    """if pd.notna(excel_ecoff) and excel_ecoff > 0:
+    if pd.notna(excel_ecoff) and excel_ecoff > 0:
         ax.axvline(
             np.log2(excel_ecoff),
             color="red",
             linestyle=":",
             linewidth=1.5,
             label=f"Excel ECOFF = {excel_ecoff:g}",
-        )"""
+        )
 
     # Aggregate ECOFF from Excel
     """if pd.notna(excel_aggr_ecoff) and excel_aggr_ecoff > 0:
@@ -432,7 +509,7 @@ def plot_distribution(
     ax.legend(fontsize=7, frameon=False)
 
     ax.set_title(
-        f"{row['Agent']} — distribution {row['Distribution ID']} " f"({row['Status']})"
+        f"{row[groups]} — distribution {row['Distribution ID']} " f"({row['Status']})"
     )
 
     # ax.legend()
@@ -441,7 +518,7 @@ def plot_distribution(
     safe_agent = re.sub(
         r"[^A-Za-z0-9_.-]+",
         "_",
-        str(row["Agent"]),
+        str(row[groups]),
     )
 
     fig.savefig(
@@ -600,6 +677,21 @@ def plot_agent_geometric_means(agent_summary, plot_dir, group_by="Agent"):
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
     ax.legend(frameon=False)
+
+    row_counts = agent_summary['N']
+
+    excel_top = agent_summary["Excel geometric mean"] + agent_summary["Excel SD"]
+    fitted_top = agent_summary["Fitted geometric mean"] + agent_summary["Fitted SD"]
+    label_y = np.maximum(excel_top, fitted_top)
+
+    # Add some headroom so the count labels fit above the error bars.
+    y_range = ax.get_ylim()[1] - ax.get_ylim()[0]
+    label_y += y_range * 0.025
+
+    for xi, yi, count in zip(x, label_y, row_counts):
+        ax.text(xi, yi, count, ha="center", va="bottom", fontsize=8)
+
+    ax.set_ylim(top=max(ax.get_ylim()[1], label_y.max() + y_range * 0.04))
 
     fig.tight_layout()
     fig.savefig(
