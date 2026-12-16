@@ -4,6 +4,9 @@ import numpy as np
 from pathlib import Path
 import re
 from ecoff_fitter.graphs import plot_mic_distribution
+from matplotlib.ticker import FuncFormatter
+from scipy.stats import norm
+from ecoff_fitter.range_search import CountRangeSelector
 
 
 def plot_auto_def_distributions(
@@ -288,7 +291,7 @@ def plot_residuals(
     """Plot one point per signed residual, grouped by the given column."""
     positions, groups = pd.factorize(residual_df[group_by], use_na_sentinel=False)
     values = residual_df[residual_col]
-    label = "Residual (twofold dilution steps)"
+    label = "Absolute difference between fitted log2(ECOFFs)"
     group_span = max(3, 0.45 * len(groups) + 1.5)
     if horizontal:
         fig, ax = plt.subplots(figsize=(10, group_span))
@@ -512,6 +515,15 @@ def plot_distribution(
         f"{row[groups]} — distribution {row['Distribution ID']} " f"({row['Status']})"
     )
 
+    def decimal_mic(value):
+        return np.format_float_positional(
+            float(value), precision=4, fractional=False, trim="-"
+        )
+
+    ax.xaxis.set_major_formatter(
+        FuncFormatter(lambda x, _: decimal_mic(np.exp2(x)))
+    )
+
     # ax.legend()
     fig.tight_layout()
 
@@ -528,6 +540,66 @@ def plot_distribution(
     )
 
     # plt.show()
+    plt.close(fig)
+
+
+def plot_cumulative_fit_comparison(
+    row, row_number, fitter, ecoff, observed_data, workbook_fit, plot_dir, groups="Agent"
+):
+    """Save the fitted cumulative count curves and observed ECOFFitter fit points."""
+    selection = fitter.selection_
+    prepared = CountRangeSelector(
+        observed_data,
+        range_search=selection.range_search,
+        dilution_factor=selection.dilution_factor,
+        cumulative=selection.cumulative,
+        park_from_mic=selection.park_from_mic,
+    ).prepare_data()
+    start, end = fitter.inclusion_range_
+    x_observed = prepared.pmic_[start : end + 1]
+    y_observed = prepared.observed_cumulative_[start : end + 1]
+
+    curves = [
+        ("ECOFFitter", fitter.mu_, fitter.sigma_, fitter.n_est_,
+         np.log2(ecoff), "tab:blue"),
+    ]
+    if workbook_fit["Fit status"] == "Completed":
+        mean, sd, total, cutoff = pd.to_numeric(
+            workbook_fit[["Log2 mean", "Log2 SD", "Nest", "Cutoff set 1 log2 MIC-hi"]],
+            errors="coerce",
+        ).to_numpy(dtype=float)
+        if np.isfinite([mean, sd, total, cutoff]).all() and sd > 0 and total > 0:
+            curves.append(("MicDat117", mean, sd, total, cutoff, "tab:orange"))
+
+    limits = [*x_observed, *(curve[4] for curve in curves)]
+    x = np.linspace(min(limits) - 0.35, max(limits) + 0.35, 400)
+    fig, ax = plt.subplots(figsize=(6, 4))
+    for label, mean, sd, total, cutoff, color in curves:
+        workbook_curve = label == "MicDat117"
+        linestyle = "--" if workbook_curve else "-"
+        ax.plot(x, total * norm.cdf(x, loc=mean, scale=sd), color=color,
+                linestyle=linestyle, linewidth=1.6, label=f"{label} (SD {sd:.3f})")
+        ax.axvline(cutoff, color=color, alpha=0.75,
+                   linestyle=(0, (5, 5)) if workbook_curve else "-",
+                   linewidth=1.1)
+    ax.scatter(x_observed, y_observed, color="black", s=16, zorder=3,
+               label="Observed ECOFFitter fit points")
+    if len(curves) == 1:
+        ax.text(0.02, 0.02, "MicDat117 fit unavailable", transform=ax.transAxes,
+                fontsize=8)
+
+    ax.set_xlim(x[0], x[-1])
+    ax.set_xticks(x_observed, [f"{np.exp2(value):g}" for value in x_observed])
+    ax.set_xlabel("MIC (mg/L)")
+    ax.set_ylabel("Cumulative count")
+    ax.set_title(f"{row[groups]} — distribution {row['Distribution ID']}")
+    ax.legend(frameon=False, fontsize=8)
+    ax.spines[["top", "right"]].set_visible(False)
+    fig.tight_layout()
+
+    safe_group = re.sub(r"[^A-Za-z0-9_.-]+", "_", str(row[groups]))
+    fig.savefig(plot_dir / f"{row_number:03d}_{safe_group}_S.png",
+                dpi=300, bbox_inches="tight")
     plt.close(fig)
 
 
